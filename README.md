@@ -736,6 +736,7 @@
 | [0813-largest-sum-of-averages](https://github.com/rajadityapal05/leetcode/tree/master/0813-largest-sum-of-averages) |
 | [0817-linked-list-components](https://github.com/rajadityapal05/leetcode/tree/master/0817-linked-list-components) |
 | [0833-find-and-replace-in-string](https://github.com/rajadityapal05/leetcode/tree/master/0833-find-and-replace-in-string) |
+| [0835-image-overlap](https://github.com/rajadityapal05/leetcode/tree/master/0835-image-overlap) |
 | [0840-magic-squares-in-grid](https://github.com/rajadityapal05/leetcode/tree/master/0840-magic-squares-in-grid) |
 | [0843-guess-the-word](https://github.com/rajadityapal05/leetcode/tree/master/0843-guess-the-word) |
 | [0845-longest-mountain-in-array](https://github.com/rajadityapal05/leetcode/tree/master/0845-longest-mountain-in-array) |
@@ -1549,6 +1550,7 @@
 | [0695-max-area-of-island](https://github.com/rajadityapal05/leetcode/tree/master/0695-max-area-of-island) |
 | [0782-transform-to-chessboard](https://github.com/rajadityapal05/leetcode/tree/master/0782-transform-to-chessboard) |
 | [0807-max-increase-to-keep-city-skyline](https://github.com/rajadityapal05/leetcode/tree/master/0807-max-increase-to-keep-city-skyline) |
+| [0835-image-overlap](https://github.com/rajadityapal05/leetcode/tree/master/0835-image-overlap) |
 | [0840-magic-squares-in-grid](https://github.com/rajadityapal05/leetcode/tree/master/0840-magic-squares-in-grid) |
 | [0861-score-after-flipping-matrix](https://github.com/rajadityapal05/leetcode/tree/master/0861-score-after-flipping-matrix) |
 | [0867-transpose-matrix](https://github.com/rajadityapal05/leetcode/tree/master/0867-transpose-matrix) |
