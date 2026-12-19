@@ -355,6 +355,7 @@
 | [0720-longest-word-in-dictionary](https://github.com/rajadityapal05/leetcode/tree/master/0720-longest-word-in-dictionary) |
 | [0721-accounts-merge](https://github.com/rajadityapal05/leetcode/tree/master/0721-accounts-merge) |
 | [0722-remove-comments](https://github.com/rajadityapal05/leetcode/tree/master/0722-remove-comments) |
+| [0752-open-the-lock](https://github.com/rajadityapal05/leetcode/tree/master/0752-open-the-lock) |
 | [0833-find-and-replace-in-string](https://github.com/rajadityapal05/leetcode/tree/master/0833-find-and-replace-in-string) |
 | [0843-guess-the-word](https://github.com/rajadityapal05/leetcode/tree/master/0843-guess-the-word) |
 | [0848-shifting-letters](https://github.com/rajadityapal05/leetcode/tree/master/0848-shifting-letters) |
@@ -741,6 +742,7 @@
 | [0735-asteroid-collision](https://github.com/rajadityapal05/leetcode/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/rajadityapal05/leetcode/tree/master/0739-daily-temperatures) |
 | [0740-delete-and-earn](https://github.com/rajadityapal05/leetcode/tree/master/0740-delete-and-earn) |
+| [0752-open-the-lock](https://github.com/rajadityapal05/leetcode/tree/master/0752-open-the-lock) |
 | [0775-global-and-local-inversions](https://github.com/rajadityapal05/leetcode/tree/master/0775-global-and-local-inversions) |
 | [0781-rabbits-in-forest](https://github.com/rajadityapal05/leetcode/tree/master/0781-rabbits-in-forest) |
 | [0782-transform-to-chessboard](https://github.com/rajadityapal05/leetcode/tree/master/0782-transform-to-chessboard) |
@@ -958,6 +960,7 @@
 | [0690-employee-importance](https://github.com/rajadityapal05/leetcode/tree/master/0690-employee-importance) |
 | [0695-max-area-of-island](https://github.com/rajadityapal05/leetcode/tree/master/0695-max-area-of-island) |
 | [0721-accounts-merge](https://github.com/rajadityapal05/leetcode/tree/master/0721-accounts-merge) |
+| [0752-open-the-lock](https://github.com/rajadityapal05/leetcode/tree/master/0752-open-the-lock) |
 | [0959-regions-cut-by-slashes](https://github.com/rajadityapal05/leetcode/tree/master/0959-regions-cut-by-slashes) |
 | [1034-coloring-a-border](https://github.com/rajadityapal05/leetcode/tree/master/1034-coloring-a-border) |
 | [1162-as-far-from-land-as-possible](https://github.com/rajadityapal05/leetcode/tree/master/1162-as-far-from-land-as-possible) |
@@ -1166,6 +1169,7 @@
 | [0720-longest-word-in-dictionary](https://github.com/rajadityapal05/leetcode/tree/master/0720-longest-word-in-dictionary) |
 | [0721-accounts-merge](https://github.com/rajadityapal05/leetcode/tree/master/0721-accounts-merge) |
 | [0740-delete-and-earn](https://github.com/rajadityapal05/leetcode/tree/master/0740-delete-and-earn) |
+| [0752-open-the-lock](https://github.com/rajadityapal05/leetcode/tree/master/0752-open-the-lock) |
 | [0781-rabbits-in-forest](https://github.com/rajadityapal05/leetcode/tree/master/0781-rabbits-in-forest) |
 | [0805-split-array-with-same-average](https://github.com/rajadityapal05/leetcode/tree/master/0805-split-array-with-same-average) |
 | [0817-linked-list-components](https://github.com/rajadityapal05/leetcode/tree/master/0817-linked-list-components) |
@@ -2033,4 +2037,8 @@
 |  |
 | ------- |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/rajadityapal05/leetcode/tree/master/0718-maximum-length-of-repeated-subarray) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0752-open-the-lock](https://github.com/rajadityapal05/leetcode/tree/master/0752-open-the-lock) |
 <!---LeetCode Topics End-->
