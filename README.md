@@ -750,6 +750,7 @@
 | [0775-global-and-local-inversions](https://github.com/rajadityapal05/leetcode/tree/master/0775-global-and-local-inversions) |
 | [0781-rabbits-in-forest](https://github.com/rajadityapal05/leetcode/tree/master/0781-rabbits-in-forest) |
 | [0782-transform-to-chessboard](https://github.com/rajadityapal05/leetcode/tree/master/0782-transform-to-chessboard) |
+| [0786-k-th-smallest-prime-fraction](https://github.com/rajadityapal05/leetcode/tree/master/0786-k-th-smallest-prime-fraction) |
 | [0789-escape-the-ghosts](https://github.com/rajadityapal05/leetcode/tree/master/0789-escape-the-ghosts) |
 | [0794-valid-tic-tac-toe-state](https://github.com/rajadityapal05/leetcode/tree/master/0794-valid-tic-tac-toe-state) |
 | [0795-number-of-subarrays-with-bounded-maximum](https://github.com/rajadityapal05/leetcode/tree/master/0795-number-of-subarrays-with-bounded-maximum) |
@@ -1073,6 +1074,7 @@
 | [0720-longest-word-in-dictionary](https://github.com/rajadityapal05/leetcode/tree/master/0720-longest-word-in-dictionary) |
 | [0721-accounts-merge](https://github.com/rajadityapal05/leetcode/tree/master/0721-accounts-merge) |
 | [0769-max-chunks-to-make-sorted](https://github.com/rajadityapal05/leetcode/tree/master/0769-max-chunks-to-make-sorted) |
+| [0786-k-th-smallest-prime-fraction](https://github.com/rajadityapal05/leetcode/tree/master/0786-k-th-smallest-prime-fraction) |
 | [0833-find-and-replace-in-string](https://github.com/rajadityapal05/leetcode/tree/master/0833-find-and-replace-in-string) |
 | [0846-hand-of-straights](https://github.com/rajadityapal05/leetcode/tree/master/0846-hand-of-straights) |
 | [0853-car-fleet](https://github.com/rajadityapal05/leetcode/tree/master/0853-car-fleet) |
@@ -1294,6 +1296,7 @@
 | [0729-my-calendar-i](https://github.com/rajadityapal05/leetcode/tree/master/0729-my-calendar-i) |
 | [0731-my-calendar-ii](https://github.com/rajadityapal05/leetcode/tree/master/0731-my-calendar-ii) |
 | [0754-reach-a-number](https://github.com/rajadityapal05/leetcode/tree/master/0754-reach-a-number) |
+| [0786-k-th-smallest-prime-fraction](https://github.com/rajadityapal05/leetcode/tree/master/0786-k-th-smallest-prime-fraction) |
 | [0793-preimage-size-of-factorial-zeroes-function](https://github.com/rajadityapal05/leetcode/tree/master/0793-preimage-size-of-factorial-zeroes-function) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/rajadityapal05/leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/rajadityapal05/leetcode/tree/master/0875-koko-eating-bananas) |
@@ -1326,6 +1329,7 @@
 | [0611-valid-triangle-number](https://github.com/rajadityapal05/leetcode/tree/master/0611-valid-triangle-number) |
 | [0633-sum-of-square-numbers](https://github.com/rajadityapal05/leetcode/tree/master/0633-sum-of-square-numbers) |
 | [0658-find-k-closest-elements](https://github.com/rajadityapal05/leetcode/tree/master/0658-find-k-closest-elements) |
+| [0786-k-th-smallest-prime-fraction](https://github.com/rajadityapal05/leetcode/tree/master/0786-k-th-smallest-prime-fraction) |
 | [0795-number-of-subarrays-with-bounded-maximum](https://github.com/rajadityapal05/leetcode/tree/master/0795-number-of-subarrays-with-bounded-maximum) |
 | [0809-expressive-words](https://github.com/rajadityapal05/leetcode/tree/master/0809-expressive-words) |
 | [0845-longest-mountain-in-array](https://github.com/rajadityapal05/leetcode/tree/master/0845-longest-mountain-in-array) |
@@ -1754,6 +1758,7 @@
 | [0658-find-k-closest-elements](https://github.com/rajadityapal05/leetcode/tree/master/0658-find-k-closest-elements) |
 | [0659-split-array-into-consecutive-subsequences](https://github.com/rajadityapal05/leetcode/tree/master/0659-split-array-into-consecutive-subsequences) |
 | [0692-top-k-frequent-words](https://github.com/rajadityapal05/leetcode/tree/master/0692-top-k-frequent-words) |
+| [0786-k-th-smallest-prime-fraction](https://github.com/rajadityapal05/leetcode/tree/master/0786-k-th-smallest-prime-fraction) |
 | [0912-sort-an-array](https://github.com/rajadityapal05/leetcode/tree/master/0912-sort-an-array) |
 | [0973-k-closest-points-to-origin](https://github.com/rajadityapal05/leetcode/tree/master/0973-k-closest-points-to-origin) |
 | [1054-distant-barcodes](https://github.com/rajadityapal05/leetcode/tree/master/1054-distant-barcodes) |
