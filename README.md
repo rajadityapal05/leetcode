@@ -765,6 +765,7 @@
 | [0813-largest-sum-of-averages](https://github.com/rajadityapal05/leetcode/tree/master/0813-largest-sum-of-averages) |
 | [0817-linked-list-components](https://github.com/rajadityapal05/leetcode/tree/master/0817-linked-list-components) |
 | [0820-short-encoding-of-words](https://github.com/rajadityapal05/leetcode/tree/master/0820-short-encoding-of-words) |
+| [0822-card-flipping-game](https://github.com/rajadityapal05/leetcode/tree/master/0822-card-flipping-game) |
 | [0833-find-and-replace-in-string](https://github.com/rajadityapal05/leetcode/tree/master/0833-find-and-replace-in-string) |
 | [0835-image-overlap](https://github.com/rajadityapal05/leetcode/tree/master/0835-image-overlap) |
 | [0840-magic-squares-in-grid](https://github.com/rajadityapal05/leetcode/tree/master/0840-magic-squares-in-grid) |
@@ -1189,6 +1190,7 @@
 | [0811-subdomain-visit-count](https://github.com/rajadityapal05/leetcode/tree/master/0811-subdomain-visit-count) |
 | [0817-linked-list-components](https://github.com/rajadityapal05/leetcode/tree/master/0817-linked-list-components) |
 | [0820-short-encoding-of-words](https://github.com/rajadityapal05/leetcode/tree/master/0820-short-encoding-of-words) |
+| [0822-card-flipping-game](https://github.com/rajadityapal05/leetcode/tree/master/0822-card-flipping-game) |
 | [0833-find-and-replace-in-string](https://github.com/rajadityapal05/leetcode/tree/master/0833-find-and-replace-in-string) |
 | [0840-magic-squares-in-grid](https://github.com/rajadityapal05/leetcode/tree/master/0840-magic-squares-in-grid) |
 | [0846-hand-of-straights](https://github.com/rajadityapal05/leetcode/tree/master/0846-hand-of-straights) |
