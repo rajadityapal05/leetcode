@@ -356,6 +356,7 @@
 | [0721-accounts-merge](https://github.com/rajadityapal05/leetcode/tree/master/0721-accounts-merge) |
 | [0722-remove-comments](https://github.com/rajadityapal05/leetcode/tree/master/0722-remove-comments) |
 | [0752-open-the-lock](https://github.com/rajadityapal05/leetcode/tree/master/0752-open-the-lock) |
+| [0792-number-of-matching-subsequences](https://github.com/rajadityapal05/leetcode/tree/master/0792-number-of-matching-subsequences) |
 | [0809-expressive-words](https://github.com/rajadityapal05/leetcode/tree/master/0809-expressive-words) |
 | [0811-subdomain-visit-count](https://github.com/rajadityapal05/leetcode/tree/master/0811-subdomain-visit-count) |
 | [0820-short-encoding-of-words](https://github.com/rajadityapal05/leetcode/tree/master/0820-short-encoding-of-words) |
@@ -471,6 +472,7 @@
 | [0740-delete-and-earn](https://github.com/rajadityapal05/leetcode/tree/master/0740-delete-and-earn) |
 | [0764-largest-plus-sign](https://github.com/rajadityapal05/leetcode/tree/master/0764-largest-plus-sign) |
 | [0788-rotated-digits](https://github.com/rajadityapal05/leetcode/tree/master/0788-rotated-digits) |
+| [0792-number-of-matching-subsequences](https://github.com/rajadityapal05/leetcode/tree/master/0792-number-of-matching-subsequences) |
 | [0805-split-array-with-same-average](https://github.com/rajadityapal05/leetcode/tree/master/0805-split-array-with-same-average) |
 | [0808-soup-servings](https://github.com/rajadityapal05/leetcode/tree/master/0808-soup-servings) |
 | [0813-largest-sum-of-averages](https://github.com/rajadityapal05/leetcode/tree/master/0813-largest-sum-of-averages) |
@@ -757,6 +759,7 @@
 | [0782-transform-to-chessboard](https://github.com/rajadityapal05/leetcode/tree/master/0782-transform-to-chessboard) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/rajadityapal05/leetcode/tree/master/0786-k-th-smallest-prime-fraction) |
 | [0789-escape-the-ghosts](https://github.com/rajadityapal05/leetcode/tree/master/0789-escape-the-ghosts) |
+| [0792-number-of-matching-subsequences](https://github.com/rajadityapal05/leetcode/tree/master/0792-number-of-matching-subsequences) |
 | [0794-valid-tic-tac-toe-state](https://github.com/rajadityapal05/leetcode/tree/master/0794-valid-tic-tac-toe-state) |
 | [0795-number-of-subarrays-with-bounded-maximum](https://github.com/rajadityapal05/leetcode/tree/master/0795-number-of-subarrays-with-bounded-maximum) |
 | [0805-split-array-with-same-average](https://github.com/rajadityapal05/leetcode/tree/master/0805-split-array-with-same-average) |
@@ -1089,6 +1092,7 @@
 | [0721-accounts-merge](https://github.com/rajadityapal05/leetcode/tree/master/0721-accounts-merge) |
 | [0769-max-chunks-to-make-sorted](https://github.com/rajadityapal05/leetcode/tree/master/0769-max-chunks-to-make-sorted) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/rajadityapal05/leetcode/tree/master/0786-k-th-smallest-prime-fraction) |
+| [0792-number-of-matching-subsequences](https://github.com/rajadityapal05/leetcode/tree/master/0792-number-of-matching-subsequences) |
 | [0823-binary-trees-with-factors](https://github.com/rajadityapal05/leetcode/tree/master/0823-binary-trees-with-factors) |
 | [0825-friends-of-appropriate-ages](https://github.com/rajadityapal05/leetcode/tree/master/0825-friends-of-appropriate-ages) |
 | [0833-find-and-replace-in-string](https://github.com/rajadityapal05/leetcode/tree/master/0833-find-and-replace-in-string) |
@@ -1198,6 +1202,7 @@
 | [0740-delete-and-earn](https://github.com/rajadityapal05/leetcode/tree/master/0740-delete-and-earn) |
 | [0752-open-the-lock](https://github.com/rajadityapal05/leetcode/tree/master/0752-open-the-lock) |
 | [0781-rabbits-in-forest](https://github.com/rajadityapal05/leetcode/tree/master/0781-rabbits-in-forest) |
+| [0792-number-of-matching-subsequences](https://github.com/rajadityapal05/leetcode/tree/master/0792-number-of-matching-subsequences) |
 | [0805-split-array-with-same-average](https://github.com/rajadityapal05/leetcode/tree/master/0805-split-array-with-same-average) |
 | [0811-subdomain-visit-count](https://github.com/rajadityapal05/leetcode/tree/master/0811-subdomain-visit-count) |
 | [0817-linked-list-components](https://github.com/rajadityapal05/leetcode/tree/master/0817-linked-list-components) |
@@ -1319,6 +1324,7 @@
 | [0731-my-calendar-ii](https://github.com/rajadityapal05/leetcode/tree/master/0731-my-calendar-ii) |
 | [0754-reach-a-number](https://github.com/rajadityapal05/leetcode/tree/master/0754-reach-a-number) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/rajadityapal05/leetcode/tree/master/0786-k-th-smallest-prime-fraction) |
+| [0792-number-of-matching-subsequences](https://github.com/rajadityapal05/leetcode/tree/master/0792-number-of-matching-subsequences) |
 | [0793-preimage-size-of-factorial-zeroes-function](https://github.com/rajadityapal05/leetcode/tree/master/0793-preimage-size-of-factorial-zeroes-function) |
 | [0825-friends-of-appropriate-ages](https://github.com/rajadityapal05/leetcode/tree/master/0825-friends-of-appropriate-ages) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/rajadityapal05/leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -1937,6 +1943,7 @@
 | [0648-replace-words](https://github.com/rajadityapal05/leetcode/tree/master/0648-replace-words) |
 | [0692-top-k-frequent-words](https://github.com/rajadityapal05/leetcode/tree/master/0692-top-k-frequent-words) |
 | [0720-longest-word-in-dictionary](https://github.com/rajadityapal05/leetcode/tree/master/0720-longest-word-in-dictionary) |
+| [0792-number-of-matching-subsequences](https://github.com/rajadityapal05/leetcode/tree/master/0792-number-of-matching-subsequences) |
 | [0820-short-encoding-of-words](https://github.com/rajadityapal05/leetcode/tree/master/0820-short-encoding-of-words) |
 ## Monotonic Stack
 |  |
