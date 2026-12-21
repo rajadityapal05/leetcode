@@ -322,6 +322,7 @@
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/rajadityapal05/leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0014-longest-common-prefix](https://github.com/rajadityapal05/leetcode/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/rajadityapal05/leetcode/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/rajadityapal05/leetcode/tree/master/0032-longest-valid-parentheses) |
@@ -420,6 +421,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/rajadityapal05/leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0032-longest-valid-parentheses](https://github.com/rajadityapal05/leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0045-jump-game-ii](https://github.com/rajadityapal05/leetcode/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/rajadityapal05/leetcode/tree/master/0053-maximum-subarray) |
@@ -1343,6 +1345,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/rajadityapal05/leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/rajadityapal05/leetcode/tree/master/0011-container-with-most-water) |
 | [0027-remove-element](https://github.com/rajadityapal05/leetcode/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/rajadityapal05/leetcode/tree/master/0031-next-permutation) |
@@ -2101,4 +2104,8 @@
 |  |
 | ------- |
 | [0752-open-the-lock](https://github.com/rajadityapal05/leetcode/tree/master/0752-open-the-lock) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/rajadityapal05/leetcode/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
