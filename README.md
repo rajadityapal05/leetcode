@@ -335,6 +335,7 @@
 | [0071-simplify-path](https://github.com/rajadityapal05/leetcode/tree/master/0071-simplify-path) |
 | [0072-edit-distance](https://github.com/rajadityapal05/leetcode/tree/master/0072-edit-distance) |
 | [0079-word-search](https://github.com/rajadityapal05/leetcode/tree/master/0079-word-search) |
+| [0091-decode-ways](https://github.com/rajadityapal05/leetcode/tree/master/0091-decode-ways) |
 | [0139-word-break](https://github.com/rajadityapal05/leetcode/tree/master/0139-word-break) |
 | [0241-different-ways-to-add-parentheses](https://github.com/rajadityapal05/leetcode/tree/master/0241-different-ways-to-add-parentheses) |
 | [0273-integer-to-english-words](https://github.com/rajadityapal05/leetcode/tree/master/0273-integer-to-english-words) |
@@ -438,6 +439,7 @@
 | [0063-unique-paths-ii](https://github.com/rajadityapal05/leetcode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/rajadityapal05/leetcode/tree/master/0064-minimum-path-sum) |
 | [0072-edit-distance](https://github.com/rajadityapal05/leetcode/tree/master/0072-edit-distance) |
+| [0091-decode-ways](https://github.com/rajadityapal05/leetcode/tree/master/0091-decode-ways) |
 | [0118-pascals-triangle](https://github.com/rajadityapal05/leetcode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/rajadityapal05/leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0120-triangle](https://github.com/rajadityapal05/leetcode/tree/master/0120-triangle) |
