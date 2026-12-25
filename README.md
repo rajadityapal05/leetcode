@@ -355,6 +355,7 @@
 | [0394-decode-string](https://github.com/rajadityapal05/leetcode/tree/master/0394-decode-string) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/rajadityapal05/leetcode/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0399-evaluate-division](https://github.com/rajadityapal05/leetcode/tree/master/0399-evaluate-division) |
+| [0402-remove-k-digits](https://github.com/rajadityapal05/leetcode/tree/master/0402-remove-k-digits) |
 | [0412-fizz-buzz](https://github.com/rajadityapal05/leetcode/tree/master/0412-fizz-buzz) |
 | [0423-reconstruct-original-digits-from-english](https://github.com/rajadityapal05/leetcode/tree/master/0423-reconstruct-original-digits-from-english) |
 | [0472-concatenated-words](https://github.com/rajadityapal05/leetcode/tree/master/0472-concatenated-words) |
@@ -1438,6 +1439,7 @@
 | [0324-wiggle-sort-ii](https://github.com/rajadityapal05/leetcode/tree/master/0324-wiggle-sort-ii) |
 | [0334-increasing-triplet-subsequence](https://github.com/rajadityapal05/leetcode/tree/master/0334-increasing-triplet-subsequence) |
 | [0376-wiggle-subsequence](https://github.com/rajadityapal05/leetcode/tree/master/0376-wiggle-subsequence) |
+| [0402-remove-k-digits](https://github.com/rajadityapal05/leetcode/tree/master/0402-remove-k-digits) |
 | [0435-non-overlapping-intervals](https://github.com/rajadityapal05/leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/rajadityapal05/leetcode/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0455-assign-cookies](https://github.com/rajadityapal05/leetcode/tree/master/0455-assign-cookies) |
@@ -1577,6 +1579,7 @@
 | [0071-simplify-path](https://github.com/rajadityapal05/leetcode/tree/master/0071-simplify-path) |
 | [0388-longest-absolute-file-path](https://github.com/rajadityapal05/leetcode/tree/master/0388-longest-absolute-file-path) |
 | [0394-decode-string](https://github.com/rajadityapal05/leetcode/tree/master/0394-decode-string) |
+| [0402-remove-k-digits](https://github.com/rajadityapal05/leetcode/tree/master/0402-remove-k-digits) |
 | [0445-add-two-numbers-ii](https://github.com/rajadityapal05/leetcode/tree/master/0445-add-two-numbers-ii) |
 | [0456-132-pattern](https://github.com/rajadityapal05/leetcode/tree/master/0456-132-pattern) |
 | [0503-next-greater-element-ii](https://github.com/rajadityapal05/leetcode/tree/master/0503-next-greater-element-ii) |
@@ -2010,6 +2013,7 @@
 ## Monotonic Stack
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/rajadityapal05/leetcode/tree/master/0402-remove-k-digits) |
 | [0456-132-pattern](https://github.com/rajadityapal05/leetcode/tree/master/0456-132-pattern) |
 | [0503-next-greater-element-ii](https://github.com/rajadityapal05/leetcode/tree/master/0503-next-greater-element-ii) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/rajadityapal05/leetcode/tree/master/0581-shortest-unsorted-continuous-subarray) |
