@@ -368,6 +368,7 @@
 | [0468-validate-ip-address](https://github.com/rajadityapal05/leetcode/tree/master/0468-validate-ip-address) |
 | [0472-concatenated-words](https://github.com/rajadityapal05/leetcode/tree/master/0472-concatenated-words) |
 | [0474-ones-and-zeroes](https://github.com/rajadityapal05/leetcode/tree/master/0474-ones-and-zeroes) |
+| [0481-magical-string](https://github.com/rajadityapal05/leetcode/tree/master/0481-magical-string) |
 | [0500-keyboard-row](https://github.com/rajadityapal05/leetcode/tree/master/0500-keyboard-row) |
 | [0504-base-7](https://github.com/rajadityapal05/leetcode/tree/master/0504-base-7) |
 | [0522-longest-uncommon-subsequence-ii](https://github.com/rajadityapal05/leetcode/tree/master/0522-longest-uncommon-subsequence-ii) |
@@ -1422,6 +1423,7 @@
 | [0455-assign-cookies](https://github.com/rajadityapal05/leetcode/tree/master/0455-assign-cookies) |
 | [0457-circular-array-loop](https://github.com/rajadityapal05/leetcode/tree/master/0457-circular-array-loop) |
 | [0475-heaters](https://github.com/rajadityapal05/leetcode/tree/master/0475-heaters) |
+| [0481-magical-string](https://github.com/rajadityapal05/leetcode/tree/master/0481-magical-string) |
 | [0522-longest-uncommon-subsequence-ii](https://github.com/rajadityapal05/leetcode/tree/master/0522-longest-uncommon-subsequence-ii) |
 | [0524-longest-word-in-dictionary-through-deleting](https://github.com/rajadityapal05/leetcode/tree/master/0524-longest-word-in-dictionary-through-deleting) |
 | [0556-next-greater-element-iii](https://github.com/rajadityapal05/leetcode/tree/master/0556-next-greater-element-iii) |
