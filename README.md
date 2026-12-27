@@ -393,6 +393,7 @@
 | [0756-pyramid-transition-matrix](https://github.com/rajadityapal05/leetcode/tree/master/0756-pyramid-transition-matrix) |
 | [0763-partition-labels](https://github.com/rajadityapal05/leetcode/tree/master/0763-partition-labels) |
 | [0767-reorganize-string](https://github.com/rajadityapal05/leetcode/tree/master/0767-reorganize-string) |
+| [0777-swap-adjacent-in-lr-string](https://github.com/rajadityapal05/leetcode/tree/master/0777-swap-adjacent-in-lr-string) |
 | [0792-number-of-matching-subsequences](https://github.com/rajadityapal05/leetcode/tree/master/0792-number-of-matching-subsequences) |
 | [0809-expressive-words](https://github.com/rajadityapal05/leetcode/tree/master/0809-expressive-words) |
 | [0811-subdomain-visit-count](https://github.com/rajadityapal05/leetcode/tree/master/0811-subdomain-visit-count) |
@@ -1446,6 +1447,7 @@
 | [0633-sum-of-square-numbers](https://github.com/rajadityapal05/leetcode/tree/master/0633-sum-of-square-numbers) |
 | [0658-find-k-closest-elements](https://github.com/rajadityapal05/leetcode/tree/master/0658-find-k-closest-elements) |
 | [0763-partition-labels](https://github.com/rajadityapal05/leetcode/tree/master/0763-partition-labels) |
+| [0777-swap-adjacent-in-lr-string](https://github.com/rajadityapal05/leetcode/tree/master/0777-swap-adjacent-in-lr-string) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/rajadityapal05/leetcode/tree/master/0786-k-th-smallest-prime-fraction) |
 | [0795-number-of-subarrays-with-bounded-maximum](https://github.com/rajadityapal05/leetcode/tree/master/0795-number-of-subarrays-with-bounded-maximum) |
 | [0809-expressive-words](https://github.com/rajadityapal05/leetcode/tree/master/0809-expressive-words) |
