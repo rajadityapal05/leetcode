@@ -395,6 +395,7 @@
 | [0767-reorganize-string](https://github.com/rajadityapal05/leetcode/tree/master/0767-reorganize-string) |
 | [0777-swap-adjacent-in-lr-string](https://github.com/rajadityapal05/leetcode/tree/master/0777-swap-adjacent-in-lr-string) |
 | [0784-letter-case-permutation](https://github.com/rajadityapal05/leetcode/tree/master/0784-letter-case-permutation) |
+| [0791-custom-sort-string](https://github.com/rajadityapal05/leetcode/tree/master/0791-custom-sort-string) |
 | [0792-number-of-matching-subsequences](https://github.com/rajadityapal05/leetcode/tree/master/0792-number-of-matching-subsequences) |
 | [0809-expressive-words](https://github.com/rajadityapal05/leetcode/tree/master/0809-expressive-words) |
 | [0811-subdomain-visit-count](https://github.com/rajadityapal05/leetcode/tree/master/0811-subdomain-visit-count) |
@@ -1160,6 +1161,7 @@
 | [0767-reorganize-string](https://github.com/rajadityapal05/leetcode/tree/master/0767-reorganize-string) |
 | [0769-max-chunks-to-make-sorted](https://github.com/rajadityapal05/leetcode/tree/master/0769-max-chunks-to-make-sorted) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/rajadityapal05/leetcode/tree/master/0786-k-th-smallest-prime-fraction) |
+| [0791-custom-sort-string](https://github.com/rajadityapal05/leetcode/tree/master/0791-custom-sort-string) |
 | [0792-number-of-matching-subsequences](https://github.com/rajadityapal05/leetcode/tree/master/0792-number-of-matching-subsequences) |
 | [0823-binary-trees-with-factors](https://github.com/rajadityapal05/leetcode/tree/master/0823-binary-trees-with-factors) |
 | [0825-friends-of-appropriate-ages](https://github.com/rajadityapal05/leetcode/tree/master/0825-friends-of-appropriate-ages) |
@@ -1284,6 +1286,7 @@
 | [0763-partition-labels](https://github.com/rajadityapal05/leetcode/tree/master/0763-partition-labels) |
 | [0767-reorganize-string](https://github.com/rajadityapal05/leetcode/tree/master/0767-reorganize-string) |
 | [0781-rabbits-in-forest](https://github.com/rajadityapal05/leetcode/tree/master/0781-rabbits-in-forest) |
+| [0791-custom-sort-string](https://github.com/rajadityapal05/leetcode/tree/master/0791-custom-sort-string) |
 | [0792-number-of-matching-subsequences](https://github.com/rajadityapal05/leetcode/tree/master/0792-number-of-matching-subsequences) |
 | [0805-split-array-with-same-average](https://github.com/rajadityapal05/leetcode/tree/master/0805-split-array-with-same-average) |
 | [0811-subdomain-visit-count](https://github.com/rajadityapal05/leetcode/tree/master/0811-subdomain-visit-count) |
