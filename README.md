@@ -392,6 +392,7 @@
 | [0676-implement-magic-dictionary](https://github.com/rajadityapal05/leetcode/tree/master/0676-implement-magic-dictionary) |
 | [0677-map-sum-pairs](https://github.com/rajadityapal05/leetcode/tree/master/0677-map-sum-pairs) |
 | [0678-valid-parenthesis-string](https://github.com/rajadityapal05/leetcode/tree/master/0678-valid-parenthesis-string) |
+| [0686-repeated-string-match](https://github.com/rajadityapal05/leetcode/tree/master/0686-repeated-string-match) |
 | [0692-top-k-frequent-words](https://github.com/rajadityapal05/leetcode/tree/master/0692-top-k-frequent-words) |
 | [0720-longest-word-in-dictionary](https://github.com/rajadityapal05/leetcode/tree/master/0720-longest-word-in-dictionary) |
 | [0721-accounts-merge](https://github.com/rajadityapal05/leetcode/tree/master/0721-accounts-merge) |
@@ -2260,12 +2261,22 @@
 |  |
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/rajadityapal05/leetcode/tree/master/0187-repeated-dna-sequences) |
+| [0686-repeated-string-match](https://github.com/rajadityapal05/leetcode/tree/master/0686-repeated-string-match) |
 ## Boyer–Moore String-Search Algorithm
 |  |
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/rajadityapal05/leetcode/tree/master/0187-repeated-dna-sequences) |
+| [0686-repeated-string-match](https://github.com/rajadityapal05/leetcode/tree/master/0686-repeated-string-match) |
 ## Longest Common Subsequence
 |  |
 | ------- |
 | [0583-delete-operation-for-two-strings](https://github.com/rajadityapal05/leetcode/tree/master/0583-delete-operation-for-two-strings) |
+## String Matching
+|  |
+| ------- |
+| [0686-repeated-string-match](https://github.com/rajadityapal05/leetcode/tree/master/0686-repeated-string-match) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0686-repeated-string-match](https://github.com/rajadityapal05/leetcode/tree/master/0686-repeated-string-match) |
 <!---LeetCode Topics End-->
