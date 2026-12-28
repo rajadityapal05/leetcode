@@ -389,6 +389,7 @@
 | [0647-palindromic-substrings](https://github.com/rajadityapal05/leetcode/tree/master/0647-palindromic-substrings) |
 | [0648-replace-words](https://github.com/rajadityapal05/leetcode/tree/master/0648-replace-words) |
 | [0649-dota2-senate](https://github.com/rajadityapal05/leetcode/tree/master/0649-dota2-senate) |
+| [0676-implement-magic-dictionary](https://github.com/rajadityapal05/leetcode/tree/master/0676-implement-magic-dictionary) |
 | [0678-valid-parenthesis-string](https://github.com/rajadityapal05/leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0692-top-k-frequent-words](https://github.com/rajadityapal05/leetcode/tree/master/0692-top-k-frequent-words) |
 | [0720-longest-word-in-dictionary](https://github.com/rajadityapal05/leetcode/tree/master/0720-longest-word-in-dictionary) |
@@ -1033,6 +1034,7 @@
 | [0565-array-nesting](https://github.com/rajadityapal05/leetcode/tree/master/0565-array-nesting) |
 | [0606-construct-string-from-binary-tree](https://github.com/rajadityapal05/leetcode/tree/master/0606-construct-string-from-binary-tree) |
 | [0672-bulb-switcher-ii](https://github.com/rajadityapal05/leetcode/tree/master/0672-bulb-switcher-ii) |
+| [0676-implement-magic-dictionary](https://github.com/rajadityapal05/leetcode/tree/master/0676-implement-magic-dictionary) |
 | [0690-employee-importance](https://github.com/rajadityapal05/leetcode/tree/master/0690-employee-importance) |
 | [0695-max-area-of-island](https://github.com/rajadityapal05/leetcode/tree/master/0695-max-area-of-island) |
 | [0721-accounts-merge](https://github.com/rajadityapal05/leetcode/tree/master/0721-accounts-merge) |
@@ -1286,6 +1288,7 @@
 | [0645-set-mismatch](https://github.com/rajadityapal05/leetcode/tree/master/0645-set-mismatch) |
 | [0648-replace-words](https://github.com/rajadityapal05/leetcode/tree/master/0648-replace-words) |
 | [0659-split-array-into-consecutive-subsequences](https://github.com/rajadityapal05/leetcode/tree/master/0659-split-array-into-consecutive-subsequences) |
+| [0676-implement-magic-dictionary](https://github.com/rajadityapal05/leetcode/tree/master/0676-implement-magic-dictionary) |
 | [0690-employee-importance](https://github.com/rajadityapal05/leetcode/tree/master/0690-employee-importance) |
 | [0692-top-k-frequent-words](https://github.com/rajadityapal05/leetcode/tree/master/0692-top-k-frequent-words) |
 | [0697-degree-of-an-array](https://github.com/rajadityapal05/leetcode/tree/master/0697-degree-of-an-array) |
@@ -1357,6 +1360,7 @@
 | [0535-encode-and-decode-tinyurl](https://github.com/rajadityapal05/leetcode/tree/master/0535-encode-and-decode-tinyurl) |
 | [0622-design-circular-queue](https://github.com/rajadityapal05/leetcode/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/rajadityapal05/leetcode/tree/master/0641-design-circular-deque) |
+| [0676-implement-magic-dictionary](https://github.com/rajadityapal05/leetcode/tree/master/0676-implement-magic-dictionary) |
 | [0729-my-calendar-i](https://github.com/rajadityapal05/leetcode/tree/master/0729-my-calendar-i) |
 | [0731-my-calendar-ii](https://github.com/rajadityapal05/leetcode/tree/master/0731-my-calendar-ii) |
 | [0911-online-election](https://github.com/rajadityapal05/leetcode/tree/master/0911-online-election) |
@@ -2079,6 +2083,7 @@
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/rajadityapal05/leetcode/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0472-concatenated-words](https://github.com/rajadityapal05/leetcode/tree/master/0472-concatenated-words) |
 | [0648-replace-words](https://github.com/rajadityapal05/leetcode/tree/master/0648-replace-words) |
+| [0676-implement-magic-dictionary](https://github.com/rajadityapal05/leetcode/tree/master/0676-implement-magic-dictionary) |
 | [0692-top-k-frequent-words](https://github.com/rajadityapal05/leetcode/tree/master/0692-top-k-frequent-words) |
 | [0720-longest-word-in-dictionary](https://github.com/rajadityapal05/leetcode/tree/master/0720-longest-word-in-dictionary) |
 | [0792-number-of-matching-subsequences](https://github.com/rajadityapal05/leetcode/tree/master/0792-number-of-matching-subsequences) |
