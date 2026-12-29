@@ -414,6 +414,7 @@
 | [0820-short-encoding-of-words](https://github.com/rajadityapal05/leetcode/tree/master/0820-short-encoding-of-words) |
 | [0831-masking-personal-information](https://github.com/rajadityapal05/leetcode/tree/master/0831-masking-personal-information) |
 | [0833-find-and-replace-in-string](https://github.com/rajadityapal05/leetcode/tree/master/0833-find-and-replace-in-string) |
+| [0838-push-dominoes](https://github.com/rajadityapal05/leetcode/tree/master/0838-push-dominoes) |
 | [0842-split-array-into-fibonacci-sequence](https://github.com/rajadityapal05/leetcode/tree/master/0842-split-array-into-fibonacci-sequence) |
 | [0843-guess-the-word](https://github.com/rajadityapal05/leetcode/tree/master/0843-guess-the-word) |
 | [0848-shifting-letters](https://github.com/rajadityapal05/leetcode/tree/master/0848-shifting-letters) |
@@ -548,6 +549,7 @@
 | [0813-largest-sum-of-averages](https://github.com/rajadityapal05/leetcode/tree/master/0813-largest-sum-of-averages) |
 | [0823-binary-trees-with-factors](https://github.com/rajadityapal05/leetcode/tree/master/0823-binary-trees-with-factors) |
 | [0837-new-21-game](https://github.com/rajadityapal05/leetcode/tree/master/0837-new-21-game) |
+| [0838-push-dominoes](https://github.com/rajadityapal05/leetcode/tree/master/0838-push-dominoes) |
 | [0845-longest-mountain-in-array](https://github.com/rajadityapal05/leetcode/tree/master/0845-longest-mountain-in-array) |
 | [0873-length-of-longest-fibonacci-subsequence](https://github.com/rajadityapal05/leetcode/tree/master/0873-length-of-longest-fibonacci-subsequence) |
 | [0877-stone-game](https://github.com/rajadityapal05/leetcode/tree/master/0877-stone-game) |
@@ -1500,6 +1502,7 @@
 | [0795-number-of-subarrays-with-bounded-maximum](https://github.com/rajadityapal05/leetcode/tree/master/0795-number-of-subarrays-with-bounded-maximum) |
 | [0809-expressive-words](https://github.com/rajadityapal05/leetcode/tree/master/0809-expressive-words) |
 | [0825-friends-of-appropriate-ages](https://github.com/rajadityapal05/leetcode/tree/master/0825-friends-of-appropriate-ages) |
+| [0838-push-dominoes](https://github.com/rajadityapal05/leetcode/tree/master/0838-push-dominoes) |
 | [0845-longest-mountain-in-array](https://github.com/rajadityapal05/leetcode/tree/master/0845-longest-mountain-in-array) |
 | [0870-advantage-shuffle](https://github.com/rajadityapal05/leetcode/tree/master/0870-advantage-shuffle) |
 | [0881-boats-to-save-people](https://github.com/rajadityapal05/leetcode/tree/master/0881-boats-to-save-people) |
