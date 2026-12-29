@@ -77,6 +77,7 @@
 | [0738-monotone-increasing-digits](https://github.com/rajadityapal05/leetcode/tree/master/0738-monotone-increasing-digits) |
 | [0754-reach-a-number](https://github.com/rajadityapal05/leetcode/tree/master/0754-reach-a-number) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/rajadityapal05/leetcode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
+| [0770-basic-calculator-iv](https://github.com/rajadityapal05/leetcode/tree/master/0770-basic-calculator-iv) |
 | [0775-global-and-local-inversions](https://github.com/rajadityapal05/leetcode/tree/master/0775-global-and-local-inversions) |
 | [0779-k-th-symbol-in-grammar](https://github.com/rajadityapal05/leetcode/tree/master/0779-k-th-symbol-in-grammar) |
 | [0780-reaching-points](https://github.com/rajadityapal05/leetcode/tree/master/0780-reaching-points) |
@@ -403,6 +404,7 @@
 | [0756-pyramid-transition-matrix](https://github.com/rajadityapal05/leetcode/tree/master/0756-pyramid-transition-matrix) |
 | [0763-partition-labels](https://github.com/rajadityapal05/leetcode/tree/master/0763-partition-labels) |
 | [0767-reorganize-string](https://github.com/rajadityapal05/leetcode/tree/master/0767-reorganize-string) |
+| [0770-basic-calculator-iv](https://github.com/rajadityapal05/leetcode/tree/master/0770-basic-calculator-iv) |
 | [0777-swap-adjacent-in-lr-string](https://github.com/rajadityapal05/leetcode/tree/master/0777-swap-adjacent-in-lr-string) |
 | [0784-letter-case-permutation](https://github.com/rajadityapal05/leetcode/tree/master/0784-letter-case-permutation) |
 | [0791-custom-sort-string](https://github.com/rajadityapal05/leetcode/tree/master/0791-custom-sort-string) |
@@ -603,6 +605,7 @@
 | [0390-elimination-game](https://github.com/rajadityapal05/leetcode/tree/master/0390-elimination-game) |
 | [0394-decode-string](https://github.com/rajadityapal05/leetcode/tree/master/0394-decode-string) |
 | [0486-predict-the-winner](https://github.com/rajadityapal05/leetcode/tree/master/0486-predict-the-winner) |
+| [0770-basic-calculator-iv](https://github.com/rajadityapal05/leetcode/tree/master/0770-basic-calculator-iv) |
 | [0779-k-th-symbol-in-grammar](https://github.com/rajadityapal05/leetcode/tree/master/0779-k-th-symbol-in-grammar) |
 | [1611-minimum-one-bit-operations-to-make-integers-zero](https://github.com/rajadityapal05/leetcode/tree/master/1611-minimum-one-bit-operations-to-make-integers-zero) |
 | [1808-maximize-number-of-nice-divisors](https://github.com/rajadityapal05/leetcode/tree/master/1808-maximize-number-of-nice-divisors) |
@@ -1318,6 +1321,7 @@
 | [0756-pyramid-transition-matrix](https://github.com/rajadityapal05/leetcode/tree/master/0756-pyramid-transition-matrix) |
 | [0763-partition-labels](https://github.com/rajadityapal05/leetcode/tree/master/0763-partition-labels) |
 | [0767-reorganize-string](https://github.com/rajadityapal05/leetcode/tree/master/0767-reorganize-string) |
+| [0770-basic-calculator-iv](https://github.com/rajadityapal05/leetcode/tree/master/0770-basic-calculator-iv) |
 | [0781-rabbits-in-forest](https://github.com/rajadityapal05/leetcode/tree/master/0781-rabbits-in-forest) |
 | [0791-custom-sort-string](https://github.com/rajadityapal05/leetcode/tree/master/0791-custom-sort-string) |
 | [0792-number-of-matching-subsequences](https://github.com/rajadityapal05/leetcode/tree/master/0792-number-of-matching-subsequences) |
@@ -1679,6 +1683,7 @@
 | [0735-asteroid-collision](https://github.com/rajadityapal05/leetcode/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/rajadityapal05/leetcode/tree/master/0739-daily-temperatures) |
 | [0769-max-chunks-to-make-sorted](https://github.com/rajadityapal05/leetcode/tree/master/0769-max-chunks-to-make-sorted) |
+| [0770-basic-calculator-iv](https://github.com/rajadityapal05/leetcode/tree/master/0770-basic-calculator-iv) |
 | [0853-car-fleet](https://github.com/rajadityapal05/leetcode/tree/master/0853-car-fleet) |
 | [0856-score-of-parentheses](https://github.com/rajadityapal05/leetcode/tree/master/0856-score-of-parentheses) |
 | [0880-decoded-string-at-index](https://github.com/rajadityapal05/leetcode/tree/master/0880-decoded-string-at-index) |
