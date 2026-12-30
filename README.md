@@ -437,6 +437,7 @@
 | [0988-smallest-string-starting-from-leaf](https://github.com/rajadityapal05/leetcode/tree/master/0988-smallest-string-starting-from-leaf) |
 | [1003-check-if-word-is-valid-after-substitutions](https://github.com/rajadityapal05/leetcode/tree/master/1003-check-if-word-is-valid-after-substitutions) |
 | [1016-binary-string-with-substrings-representing-1-to-n](https://github.com/rajadityapal05/leetcode/tree/master/1016-binary-string-with-substrings-representing-1-to-n) |
+| [1023-camelcase-matching](https://github.com/rajadityapal05/leetcode/tree/master/1023-camelcase-matching) |
 | [1041-robot-bounded-in-circle](https://github.com/rajadityapal05/leetcode/tree/master/1041-robot-bounded-in-circle) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/rajadityapal05/leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1154-day-of-the-year](https://github.com/rajadityapal05/leetcode/tree/master/1154-day-of-the-year) |
@@ -919,6 +920,7 @@
 | [0985-sum-of-even-numbers-after-queries](https://github.com/rajadityapal05/leetcode/tree/master/0985-sum-of-even-numbers-after-queries) |
 | [0989-add-to-array-form-of-integer](https://github.com/rajadityapal05/leetcode/tree/master/0989-add-to-array-form-of-integer) |
 | [0996-number-of-squareful-arrays](https://github.com/rajadityapal05/leetcode/tree/master/0996-number-of-squareful-arrays) |
+| [1023-camelcase-matching](https://github.com/rajadityapal05/leetcode/tree/master/1023-camelcase-matching) |
 | [1030-matrix-cells-in-distance-order](https://github.com/rajadityapal05/leetcode/tree/master/1030-matrix-cells-in-distance-order) |
 | [1034-coloring-a-border](https://github.com/rajadityapal05/leetcode/tree/master/1034-coloring-a-border) |
 | [1037-valid-boomerang](https://github.com/rajadityapal05/leetcode/tree/master/1037-valid-boomerang) |
@@ -1521,6 +1523,7 @@
 | [0922-sort-array-by-parity-ii](https://github.com/rajadityapal05/leetcode/tree/master/0922-sort-array-by-parity-ii) |
 | [0962-maximum-width-ramp](https://github.com/rajadityapal05/leetcode/tree/master/0962-maximum-width-ramp) |
 | [0969-pancake-sorting](https://github.com/rajadityapal05/leetcode/tree/master/0969-pancake-sorting) |
+| [1023-camelcase-matching](https://github.com/rajadityapal05/leetcode/tree/master/1023-camelcase-matching) |
 | [1237-find-positive-integer-solution-for-a-given-equation](https://github.com/rajadityapal05/leetcode/tree/master/1237-find-positive-integer-solution-for-a-given-equation) |
 | [1577-number-of-ways-where-square-of-number-is-equal-to-product-of-two-numbers](https://github.com/rajadityapal05/leetcode/tree/master/1577-number-of-ways-where-square-of-number-is-equal-to-product-of-two-numbers) |
 ## Interactive
@@ -2136,6 +2139,7 @@
 | [0720-longest-word-in-dictionary](https://github.com/rajadityapal05/leetcode/tree/master/0720-longest-word-in-dictionary) |
 | [0792-number-of-matching-subsequences](https://github.com/rajadityapal05/leetcode/tree/master/0792-number-of-matching-subsequences) |
 | [0820-short-encoding-of-words](https://github.com/rajadityapal05/leetcode/tree/master/0820-short-encoding-of-words) |
+| [1023-camelcase-matching](https://github.com/rajadityapal05/leetcode/tree/master/1023-camelcase-matching) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -2319,6 +2323,7 @@
 |  |
 | ------- |
 | [0686-repeated-string-match](https://github.com/rajadityapal05/leetcode/tree/master/0686-repeated-string-match) |
+| [1023-camelcase-matching](https://github.com/rajadityapal05/leetcode/tree/master/1023-camelcase-matching) |
 ## Knuth–Morris–Pratt Algorithm
 |  |
 | ------- |
