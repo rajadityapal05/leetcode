@@ -436,6 +436,7 @@
 | [0984-string-without-aaa-or-bbb](https://github.com/rajadityapal05/leetcode/tree/master/0984-string-without-aaa-or-bbb) |
 | [0988-smallest-string-starting-from-leaf](https://github.com/rajadityapal05/leetcode/tree/master/0988-smallest-string-starting-from-leaf) |
 | [1003-check-if-word-is-valid-after-substitutions](https://github.com/rajadityapal05/leetcode/tree/master/1003-check-if-word-is-valid-after-substitutions) |
+| [1016-binary-string-with-substrings-representing-1-to-n](https://github.com/rajadityapal05/leetcode/tree/master/1016-binary-string-with-substrings-representing-1-to-n) |
 | [1041-robot-bounded-in-circle](https://github.com/rajadityapal05/leetcode/tree/master/1041-robot-bounded-in-circle) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/rajadityapal05/leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1154-day-of-the-year](https://github.com/rajadityapal05/leetcode/tree/master/1154-day-of-the-year) |
@@ -647,6 +648,7 @@
 | [0898-bitwise-ors-of-subarrays](https://github.com/rajadityapal05/leetcode/tree/master/0898-bitwise-ors-of-subarrays) |
 | [0957-prison-cells-after-n-days](https://github.com/rajadityapal05/leetcode/tree/master/0957-prison-cells-after-n-days) |
 | [0996-number-of-squareful-arrays](https://github.com/rajadityapal05/leetcode/tree/master/0996-number-of-squareful-arrays) |
+| [1016-binary-string-with-substrings-representing-1-to-n](https://github.com/rajadityapal05/leetcode/tree/master/1016-binary-string-with-substrings-representing-1-to-n) |
 | [1238-circular-permutation-in-binary-representation](https://github.com/rajadityapal05/leetcode/tree/master/1238-circular-permutation-in-binary-representation) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/rajadityapal05/leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/rajadityapal05/leetcode/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
@@ -1363,6 +1365,7 @@
 | [0981-time-based-key-value-store](https://github.com/rajadityapal05/leetcode/tree/master/0981-time-based-key-value-store) |
 | [0996-number-of-squareful-arrays](https://github.com/rajadityapal05/leetcode/tree/master/0996-number-of-squareful-arrays) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/rajadityapal05/leetcode/tree/master/1015-smallest-integer-divisible-by-k) |
+| [1016-binary-string-with-substrings-representing-1-to-n](https://github.com/rajadityapal05/leetcode/tree/master/1016-binary-string-with-substrings-representing-1-to-n) |
 | [1054-distant-barcodes](https://github.com/rajadityapal05/leetcode/tree/master/1054-distant-barcodes) |
 | [1072-flip-columns-for-maximum-number-of-equal-rows](https://github.com/rajadityapal05/leetcode/tree/master/1072-flip-columns-for-maximum-number-of-equal-rows) |
 | [1090-largest-values-from-labels](https://github.com/rajadityapal05/leetcode/tree/master/1090-largest-values-from-labels) |
@@ -1607,6 +1610,7 @@
 | [0718-maximum-length-of-repeated-subarray](https://github.com/rajadityapal05/leetcode/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [0837-new-21-game](https://github.com/rajadityapal05/leetcode/tree/master/0837-new-21-game) |
 | [0978-longest-turbulent-subarray](https://github.com/rajadityapal05/leetcode/tree/master/0978-longest-turbulent-subarray) |
+| [1016-binary-string-with-substrings-representing-1-to-n](https://github.com/rajadityapal05/leetcode/tree/master/1016-binary-string-with-substrings-representing-1-to-n) |
 | [1040-moving-stones-until-consecutive-ii](https://github.com/rajadityapal05/leetcode/tree/master/1040-moving-stones-until-consecutive-ii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/rajadityapal05/leetcode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1610-maximum-number-of-visible-points](https://github.com/rajadityapal05/leetcode/tree/master/1610-maximum-number-of-visible-points) |
