@@ -434,6 +434,7 @@
 | [0972-equal-rational-numbers](https://github.com/rajadityapal05/leetcode/tree/master/0972-equal-rational-numbers) |
 | [0981-time-based-key-value-store](https://github.com/rajadityapal05/leetcode/tree/master/0981-time-based-key-value-store) |
 | [0984-string-without-aaa-or-bbb](https://github.com/rajadityapal05/leetcode/tree/master/0984-string-without-aaa-or-bbb) |
+| [0988-smallest-string-starting-from-leaf](https://github.com/rajadityapal05/leetcode/tree/master/0988-smallest-string-starting-from-leaf) |
 | [1041-robot-bounded-in-circle](https://github.com/rajadityapal05/leetcode/tree/master/1041-robot-bounded-in-circle) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/rajadityapal05/leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1154-day-of-the-year](https://github.com/rajadityapal05/leetcode/tree/master/1154-day-of-the-year) |
@@ -1013,6 +1014,7 @@
 | [0784-letter-case-permutation](https://github.com/rajadityapal05/leetcode/tree/master/0784-letter-case-permutation) |
 | [0842-split-array-into-fibonacci-sequence](https://github.com/rajadityapal05/leetcode/tree/master/0842-split-array-into-fibonacci-sequence) |
 | [0949-largest-time-for-given-digits](https://github.com/rajadityapal05/leetcode/tree/master/0949-largest-time-for-given-digits) |
+| [0988-smallest-string-starting-from-leaf](https://github.com/rajadityapal05/leetcode/tree/master/0988-smallest-string-starting-from-leaf) |
 | [0996-number-of-squareful-arrays](https://github.com/rajadityapal05/leetcode/tree/master/0996-number-of-squareful-arrays) |
 | [1238-circular-permutation-in-binary-representation](https://github.com/rajadityapal05/leetcode/tree/master/1238-circular-permutation-in-binary-representation) |
 | [1307-verbal-arithmetic-puzzle](https://github.com/rajadityapal05/leetcode/tree/master/1307-verbal-arithmetic-puzzle) |
@@ -1062,6 +1064,7 @@
 | [0721-accounts-merge](https://github.com/rajadityapal05/leetcode/tree/master/0721-accounts-merge) |
 | [0851-loud-and-rich](https://github.com/rajadityapal05/leetcode/tree/master/0851-loud-and-rich) |
 | [0959-regions-cut-by-slashes](https://github.com/rajadityapal05/leetcode/tree/master/0959-regions-cut-by-slashes) |
+| [0988-smallest-string-starting-from-leaf](https://github.com/rajadityapal05/leetcode/tree/master/0988-smallest-string-starting-from-leaf) |
 | [1034-coloring-a-border](https://github.com/rajadityapal05/leetcode/tree/master/1034-coloring-a-border) |
 | [1766-tree-of-coprimes](https://github.com/rajadityapal05/leetcode/tree/master/1766-tree-of-coprimes) |
 | [1916-count-ways-to-build-rooms-in-an-ant-colony](https://github.com/rajadityapal05/leetcode/tree/master/1916-count-ways-to-build-rooms-in-an-ant-colony) |
@@ -2052,6 +2055,7 @@
 | [0654-maximum-binary-tree](https://github.com/rajadityapal05/leetcode/tree/master/0654-maximum-binary-tree) |
 | [0690-employee-importance](https://github.com/rajadityapal05/leetcode/tree/master/0690-employee-importance) |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/rajadityapal05/leetcode/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
+| [0988-smallest-string-starting-from-leaf](https://github.com/rajadityapal05/leetcode/tree/master/0988-smallest-string-starting-from-leaf) |
 | [1104-path-in-zigzag-labelled-binary-tree](https://github.com/rajadityapal05/leetcode/tree/master/1104-path-in-zigzag-labelled-binary-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/rajadityapal05/leetcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1766-tree-of-coprimes](https://github.com/rajadityapal05/leetcode/tree/master/1766-tree-of-coprimes) |
@@ -2066,6 +2070,7 @@
 | [0606-construct-string-from-binary-tree](https://github.com/rajadityapal05/leetcode/tree/master/0606-construct-string-from-binary-tree) |
 | [0654-maximum-binary-tree](https://github.com/rajadityapal05/leetcode/tree/master/0654-maximum-binary-tree) |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/rajadityapal05/leetcode/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
+| [0988-smallest-string-starting-from-leaf](https://github.com/rajadityapal05/leetcode/tree/master/0988-smallest-string-starting-from-leaf) |
 | [1104-path-in-zigzag-labelled-binary-tree](https://github.com/rajadityapal05/leetcode/tree/master/1104-path-in-zigzag-labelled-binary-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/rajadityapal05/leetcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Data Stream
