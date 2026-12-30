@@ -439,6 +439,7 @@
 | [1016-binary-string-with-substrings-representing-1-to-n](https://github.com/rajadityapal05/leetcode/tree/master/1016-binary-string-with-substrings-representing-1-to-n) |
 | [1023-camelcase-matching](https://github.com/rajadityapal05/leetcode/tree/master/1023-camelcase-matching) |
 | [1041-robot-bounded-in-circle](https://github.com/rajadityapal05/leetcode/tree/master/1041-robot-bounded-in-circle) |
+| [1048-longest-string-chain](https://github.com/rajadityapal05/leetcode/tree/master/1048-longest-string-chain) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/rajadityapal05/leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1154-day-of-the-year](https://github.com/rajadityapal05/leetcode/tree/master/1154-day-of-the-year) |
 | [1247-minimum-swaps-to-make-strings-equal](https://github.com/rajadityapal05/leetcode/tree/master/1247-minimum-swaps-to-make-strings-equal) |
@@ -572,6 +573,7 @@
 | [1012-numbers-with-repeated-digits](https://github.com/rajadityapal05/leetcode/tree/master/1012-numbers-with-repeated-digits) |
 | [1025-divisor-game](https://github.com/rajadityapal05/leetcode/tree/master/1025-divisor-game) |
 | [1043-partition-array-for-maximum-sum](https://github.com/rajadityapal05/leetcode/tree/master/1043-partition-array-for-maximum-sum) |
+| [1048-longest-string-chain](https://github.com/rajadityapal05/leetcode/tree/master/1048-longest-string-chain) |
 | [1130-minimum-cost-tree-from-leaf-values](https://github.com/rajadityapal05/leetcode/tree/master/1130-minimum-cost-tree-from-leaf-values) |
 | [1137-n-th-tribonacci-number](https://github.com/rajadityapal05/leetcode/tree/master/1137-n-th-tribonacci-number) |
 | [1140-stone-game-ii](https://github.com/rajadityapal05/leetcode/tree/master/1140-stone-game-ii) |
@@ -926,6 +928,7 @@
 | [1037-valid-boomerang](https://github.com/rajadityapal05/leetcode/tree/master/1037-valid-boomerang) |
 | [1040-moving-stones-until-consecutive-ii](https://github.com/rajadityapal05/leetcode/tree/master/1040-moving-stones-until-consecutive-ii) |
 | [1043-partition-array-for-maximum-sum](https://github.com/rajadityapal05/leetcode/tree/master/1043-partition-array-for-maximum-sum) |
+| [1048-longest-string-chain](https://github.com/rajadityapal05/leetcode/tree/master/1048-longest-string-chain) |
 | [1051-height-checker](https://github.com/rajadityapal05/leetcode/tree/master/1051-height-checker) |
 | [1054-distant-barcodes](https://github.com/rajadityapal05/leetcode/tree/master/1054-distant-barcodes) |
 | [1072-flip-columns-for-maximum-number-of-equal-rows](https://github.com/rajadityapal05/leetcode/tree/master/1072-flip-columns-for-maximum-number-of-equal-rows) |
@@ -1228,6 +1231,7 @@
 | [0976-largest-perimeter-triangle](https://github.com/rajadityapal05/leetcode/tree/master/0976-largest-perimeter-triangle) |
 | [1030-matrix-cells-in-distance-order](https://github.com/rajadityapal05/leetcode/tree/master/1030-matrix-cells-in-distance-order) |
 | [1040-moving-stones-until-consecutive-ii](https://github.com/rajadityapal05/leetcode/tree/master/1040-moving-stones-until-consecutive-ii) |
+| [1048-longest-string-chain](https://github.com/rajadityapal05/leetcode/tree/master/1048-longest-string-chain) |
 | [1051-height-checker](https://github.com/rajadityapal05/leetcode/tree/master/1051-height-checker) |
 | [1054-distant-barcodes](https://github.com/rajadityapal05/leetcode/tree/master/1054-distant-barcodes) |
 | [1090-largest-values-from-labels](https://github.com/rajadityapal05/leetcode/tree/master/1090-largest-values-from-labels) |
@@ -1368,6 +1372,7 @@
 | [0996-number-of-squareful-arrays](https://github.com/rajadityapal05/leetcode/tree/master/0996-number-of-squareful-arrays) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/rajadityapal05/leetcode/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1016-binary-string-with-substrings-representing-1-to-n](https://github.com/rajadityapal05/leetcode/tree/master/1016-binary-string-with-substrings-representing-1-to-n) |
+| [1048-longest-string-chain](https://github.com/rajadityapal05/leetcode/tree/master/1048-longest-string-chain) |
 | [1054-distant-barcodes](https://github.com/rajadityapal05/leetcode/tree/master/1054-distant-barcodes) |
 | [1072-flip-columns-for-maximum-number-of-equal-rows](https://github.com/rajadityapal05/leetcode/tree/master/1072-flip-columns-for-maximum-number-of-equal-rows) |
 | [1090-largest-values-from-labels](https://github.com/rajadityapal05/leetcode/tree/master/1090-largest-values-from-labels) |
@@ -1524,6 +1529,7 @@
 | [0962-maximum-width-ramp](https://github.com/rajadityapal05/leetcode/tree/master/0962-maximum-width-ramp) |
 | [0969-pancake-sorting](https://github.com/rajadityapal05/leetcode/tree/master/0969-pancake-sorting) |
 | [1023-camelcase-matching](https://github.com/rajadityapal05/leetcode/tree/master/1023-camelcase-matching) |
+| [1048-longest-string-chain](https://github.com/rajadityapal05/leetcode/tree/master/1048-longest-string-chain) |
 | [1237-find-positive-integer-solution-for-a-given-equation](https://github.com/rajadityapal05/leetcode/tree/master/1237-find-positive-integer-solution-for-a-given-equation) |
 | [1577-number-of-ways-where-square-of-number-is-equal-to-product-of-two-numbers](https://github.com/rajadityapal05/leetcode/tree/master/1577-number-of-ways-where-square-of-number-is-equal-to-product-of-two-numbers) |
 ## Interactive
