@@ -445,6 +445,7 @@
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/rajadityapal05/leetcode/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1154-day-of-the-year](https://github.com/rajadityapal05/leetcode/tree/master/1154-day-of-the-year) |
 | [1156-swap-for-longest-repeated-character-substring](https://github.com/rajadityapal05/leetcode/tree/master/1156-swap-for-longest-repeated-character-substring) |
+| [1169-invalid-transactions](https://github.com/rajadityapal05/leetcode/tree/master/1169-invalid-transactions) |
 | [1247-minimum-swaps-to-make-strings-equal](https://github.com/rajadityapal05/leetcode/tree/master/1247-minimum-swaps-to-make-strings-equal) |
 | [1307-verbal-arithmetic-puzzle](https://github.com/rajadityapal05/leetcode/tree/master/1307-verbal-arithmetic-puzzle) |
 | [1360-number-of-days-between-two-dates](https://github.com/rajadityapal05/leetcode/tree/master/1360-number-of-days-between-two-dates) |
@@ -943,6 +944,7 @@
 | [1131-maximum-of-absolute-value-expression](https://github.com/rajadityapal05/leetcode/tree/master/1131-maximum-of-absolute-value-expression) |
 | [1140-stone-game-ii](https://github.com/rajadityapal05/leetcode/tree/master/1140-stone-game-ii) |
 | [1162-as-far-from-land-as-possible](https://github.com/rajadityapal05/leetcode/tree/master/1162-as-far-from-land-as-possible) |
+| [1169-invalid-transactions](https://github.com/rajadityapal05/leetcode/tree/master/1169-invalid-transactions) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/rajadityapal05/leetcode/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/rajadityapal05/leetcode/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1248-count-number-of-nice-subarrays](https://github.com/rajadityapal05/leetcode/tree/master/1248-count-number-of-nice-subarrays) |
@@ -1240,6 +1242,7 @@
 | [1054-distant-barcodes](https://github.com/rajadityapal05/leetcode/tree/master/1054-distant-barcodes) |
 | [1090-largest-values-from-labels](https://github.com/rajadityapal05/leetcode/tree/master/1090-largest-values-from-labels) |
 | [1094-car-pooling](https://github.com/rajadityapal05/leetcode/tree/master/1094-car-pooling) |
+| [1169-invalid-transactions](https://github.com/rajadityapal05/leetcode/tree/master/1169-invalid-transactions) |
 | [1363-largest-multiple-of-three](https://github.com/rajadityapal05/leetcode/tree/master/1363-largest-multiple-of-three) |
 | [1610-maximum-number-of-visible-points](https://github.com/rajadityapal05/leetcode/tree/master/1610-maximum-number-of-visible-points) |
 | [1648-sell-diminishing-valued-colored-balls](https://github.com/rajadityapal05/leetcode/tree/master/1648-sell-diminishing-valued-colored-balls) |
@@ -1382,6 +1385,7 @@
 | [1079-letter-tile-possibilities](https://github.com/rajadityapal05/leetcode/tree/master/1079-letter-tile-possibilities) |
 | [1090-largest-values-from-labels](https://github.com/rajadityapal05/leetcode/tree/master/1090-largest-values-from-labels) |
 | [1156-swap-for-longest-repeated-character-substring](https://github.com/rajadityapal05/leetcode/tree/master/1156-swap-for-longest-repeated-character-substring) |
+| [1169-invalid-transactions](https://github.com/rajadityapal05/leetcode/tree/master/1169-invalid-transactions) |
 | [1248-count-number-of-nice-subarrays](https://github.com/rajadityapal05/leetcode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1399-count-largest-group](https://github.com/rajadityapal05/leetcode/tree/master/1399-count-largest-group) |
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/rajadityapal05/leetcode/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
