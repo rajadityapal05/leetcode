@@ -453,6 +453,7 @@
 | [1239-maximum-length-of-a-concatenated-string-with-unique-characters](https://github.com/rajadityapal05/leetcode/tree/master/1239-maximum-length-of-a-concatenated-string-with-unique-characters) |
 | [1247-minimum-swaps-to-make-strings-equal](https://github.com/rajadityapal05/leetcode/tree/master/1247-minimum-swaps-to-make-strings-equal) |
 | [1268-search-suggestions-system](https://github.com/rajadityapal05/leetcode/tree/master/1268-search-suggestions-system) |
+| [1286-iterator-for-combination](https://github.com/rajadityapal05/leetcode/tree/master/1286-iterator-for-combination) |
 | [1307-verbal-arithmetic-puzzle](https://github.com/rajadityapal05/leetcode/tree/master/1307-verbal-arithmetic-puzzle) |
 | [1360-number-of-days-between-two-dates](https://github.com/rajadityapal05/leetcode/tree/master/1360-number-of-days-between-two-dates) |
 | [1447-simplified-fractions](https://github.com/rajadityapal05/leetcode/tree/master/1447-simplified-fractions) |
@@ -1045,6 +1046,7 @@
 | [1079-letter-tile-possibilities](https://github.com/rajadityapal05/leetcode/tree/master/1079-letter-tile-possibilities) |
 | [1238-circular-permutation-in-binary-representation](https://github.com/rajadityapal05/leetcode/tree/master/1238-circular-permutation-in-binary-representation) |
 | [1239-maximum-length-of-a-concatenated-string-with-unique-characters](https://github.com/rajadityapal05/leetcode/tree/master/1239-maximum-length-of-a-concatenated-string-with-unique-characters) |
+| [1286-iterator-for-combination](https://github.com/rajadityapal05/leetcode/tree/master/1286-iterator-for-combination) |
 | [1307-verbal-arithmetic-puzzle](https://github.com/rajadityapal05/leetcode/tree/master/1307-verbal-arithmetic-puzzle) |
 | [1467-probability-of-a-two-boxes-having-the-same-number-of-distinct-balls](https://github.com/rajadityapal05/leetcode/tree/master/1467-probability-of-a-two-boxes-having-the-same-number-of-distinct-balls) |
 | [1799-maximize-score-after-n-operations](https://github.com/rajadityapal05/leetcode/tree/master/1799-maximize-score-after-n-operations) |
@@ -1437,6 +1439,7 @@
 | [0731-my-calendar-ii](https://github.com/rajadityapal05/leetcode/tree/master/0731-my-calendar-ii) |
 | [0911-online-election](https://github.com/rajadityapal05/leetcode/tree/master/0911-online-election) |
 | [0981-time-based-key-value-store](https://github.com/rajadityapal05/leetcode/tree/master/0981-time-based-key-value-store) |
+| [1286-iterator-for-combination](https://github.com/rajadityapal05/leetcode/tree/master/1286-iterator-for-combination) |
 | [1352-product-of-the-last-k-numbers](https://github.com/rajadityapal05/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1622-fancy-sequence](https://github.com/rajadityapal05/leetcode/tree/master/1622-fancy-sequence) |
 ## Randomized
@@ -2239,6 +2242,7 @@
 |  |
 | ------- |
 | [0284-peeking-iterator](https://github.com/rajadityapal05/leetcode/tree/master/0284-peeking-iterator) |
+| [1286-iterator-for-combination](https://github.com/rajadityapal05/leetcode/tree/master/1286-iterator-for-combination) |
 ## Knapsack Problem
 |  |
 | ------- |
