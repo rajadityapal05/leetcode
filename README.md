@@ -452,6 +452,7 @@
 | [1234-replace-the-substring-for-balanced-string](https://github.com/rajadityapal05/leetcode/tree/master/1234-replace-the-substring-for-balanced-string) |
 | [1239-maximum-length-of-a-concatenated-string-with-unique-characters](https://github.com/rajadityapal05/leetcode/tree/master/1239-maximum-length-of-a-concatenated-string-with-unique-characters) |
 | [1247-minimum-swaps-to-make-strings-equal](https://github.com/rajadityapal05/leetcode/tree/master/1247-minimum-swaps-to-make-strings-equal) |
+| [1268-search-suggestions-system](https://github.com/rajadityapal05/leetcode/tree/master/1268-search-suggestions-system) |
 | [1307-verbal-arithmetic-puzzle](https://github.com/rajadityapal05/leetcode/tree/master/1307-verbal-arithmetic-puzzle) |
 | [1360-number-of-days-between-two-dates](https://github.com/rajadityapal05/leetcode/tree/master/1360-number-of-days-between-two-dates) |
 | [1447-simplified-fractions](https://github.com/rajadityapal05/leetcode/tree/master/1447-simplified-fractions) |
@@ -962,6 +963,7 @@
 | [1250-check-if-it-is-a-good-array](https://github.com/rajadityapal05/leetcode/tree/master/1250-check-if-it-is-a-good-array) |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/rajadityapal05/leetcode/tree/master/1252-cells-with-odd-values-in-a-matrix) |
 | [1266-minimum-time-visiting-all-points](https://github.com/rajadityapal05/leetcode/tree/master/1266-minimum-time-visiting-all-points) |
+| [1268-search-suggestions-system](https://github.com/rajadityapal05/leetcode/tree/master/1268-search-suggestions-system) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/rajadityapal05/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/rajadityapal05/leetcode/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
 | [1307-verbal-arithmetic-puzzle](https://github.com/rajadityapal05/leetcode/tree/master/1307-verbal-arithmetic-puzzle) |
@@ -1257,6 +1259,7 @@
 | [1094-car-pooling](https://github.com/rajadityapal05/leetcode/tree/master/1094-car-pooling) |
 | [1169-invalid-transactions](https://github.com/rajadityapal05/leetcode/tree/master/1169-invalid-transactions) |
 | [1170-compare-strings-by-frequency-of-the-smallest-character](https://github.com/rajadityapal05/leetcode/tree/master/1170-compare-strings-by-frequency-of-the-smallest-character) |
+| [1268-search-suggestions-system](https://github.com/rajadityapal05/leetcode/tree/master/1268-search-suggestions-system) |
 | [1363-largest-multiple-of-three](https://github.com/rajadityapal05/leetcode/tree/master/1363-largest-multiple-of-three) |
 | [1610-maximum-number-of-visible-points](https://github.com/rajadityapal05/leetcode/tree/master/1610-maximum-number-of-visible-points) |
 | [1648-sell-diminishing-valued-colored-balls](https://github.com/rajadityapal05/leetcode/tree/master/1648-sell-diminishing-valued-colored-balls) |
@@ -1511,6 +1514,7 @@
 | [1170-compare-strings-by-frequency-of-the-smallest-character](https://github.com/rajadityapal05/leetcode/tree/master/1170-compare-strings-by-frequency-of-the-smallest-character) |
 | [1201-ugly-number-iii](https://github.com/rajadityapal05/leetcode/tree/master/1201-ugly-number-iii) |
 | [1237-find-positive-integer-solution-for-a-given-equation](https://github.com/rajadityapal05/leetcode/tree/master/1237-find-positive-integer-solution-for-a-given-equation) |
+| [1268-search-suggestions-system](https://github.com/rajadityapal05/leetcode/tree/master/1268-search-suggestions-system) |
 | [1648-sell-diminishing-valued-colored-balls](https://github.com/rajadityapal05/leetcode/tree/master/1648-sell-diminishing-valued-colored-balls) |
 | [1739-building-boxes](https://github.com/rajadityapal05/leetcode/tree/master/1739-building-boxes) |
 | [1802-maximum-value-at-a-given-index-in-a-bounded-array](https://github.com/rajadityapal05/leetcode/tree/master/1802-maximum-value-at-a-given-index-in-a-bounded-array) |
@@ -2020,6 +2024,7 @@
 | [0973-k-closest-points-to-origin](https://github.com/rajadityapal05/leetcode/tree/master/0973-k-closest-points-to-origin) |
 | [1054-distant-barcodes](https://github.com/rajadityapal05/leetcode/tree/master/1054-distant-barcodes) |
 | [1094-car-pooling](https://github.com/rajadityapal05/leetcode/tree/master/1094-car-pooling) |
+| [1268-search-suggestions-system](https://github.com/rajadityapal05/leetcode/tree/master/1268-search-suggestions-system) |
 | [1648-sell-diminishing-valued-colored-balls](https://github.com/rajadityapal05/leetcode/tree/master/1648-sell-diminishing-valued-colored-balls) |
 | [1686-stone-game-vi](https://github.com/rajadityapal05/leetcode/tree/master/1686-stone-game-vi) |
 | [1753-maximum-score-from-removing-stones](https://github.com/rajadityapal05/leetcode/tree/master/1753-maximum-score-from-removing-stones) |
@@ -2180,6 +2185,7 @@
 | [0820-short-encoding-of-words](https://github.com/rajadityapal05/leetcode/tree/master/0820-short-encoding-of-words) |
 | [1023-camelcase-matching](https://github.com/rajadityapal05/leetcode/tree/master/1023-camelcase-matching) |
 | [1233-remove-sub-folders-from-the-filesystem](https://github.com/rajadityapal05/leetcode/tree/master/1233-remove-sub-folders-from-the-filesystem) |
+| [1268-search-suggestions-system](https://github.com/rajadityapal05/leetcode/tree/master/1268-search-suggestions-system) |
 ## Monotonic Stack
 |  |
 | ------- |
