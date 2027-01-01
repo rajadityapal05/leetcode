@@ -454,6 +454,7 @@
 | [1247-minimum-swaps-to-make-strings-equal](https://github.com/rajadityapal05/leetcode/tree/master/1247-minimum-swaps-to-make-strings-equal) |
 | [1268-search-suggestions-system](https://github.com/rajadityapal05/leetcode/tree/master/1268-search-suggestions-system) |
 | [1286-iterator-for-combination](https://github.com/rajadityapal05/leetcode/tree/master/1286-iterator-for-combination) |
+| [1297-maximum-number-of-occurrences-of-a-substring](https://github.com/rajadityapal05/leetcode/tree/master/1297-maximum-number-of-occurrences-of-a-substring) |
 | [1307-verbal-arithmetic-puzzle](https://github.com/rajadityapal05/leetcode/tree/master/1307-verbal-arithmetic-puzzle) |
 | [1360-number-of-days-between-two-dates](https://github.com/rajadityapal05/leetcode/tree/master/1360-number-of-days-between-two-dates) |
 | [1447-simplified-fractions](https://github.com/rajadityapal05/leetcode/tree/master/1447-simplified-fractions) |
@@ -1408,6 +1409,7 @@
 | [1170-compare-strings-by-frequency-of-the-smallest-character](https://github.com/rajadityapal05/leetcode/tree/master/1170-compare-strings-by-frequency-of-the-smallest-character) |
 | [1177-can-make-palindrome-from-substring](https://github.com/rajadityapal05/leetcode/tree/master/1177-can-make-palindrome-from-substring) |
 | [1248-count-number-of-nice-subarrays](https://github.com/rajadityapal05/leetcode/tree/master/1248-count-number-of-nice-subarrays) |
+| [1297-maximum-number-of-occurrences-of-a-substring](https://github.com/rajadityapal05/leetcode/tree/master/1297-maximum-number-of-occurrences-of-a-substring) |
 | [1399-count-largest-group](https://github.com/rajadityapal05/leetcode/tree/master/1399-count-largest-group) |
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/rajadityapal05/leetcode/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 | [1577-number-of-ways-where-square-of-number-is-equal-to-product-of-two-numbers](https://github.com/rajadityapal05/leetcode/tree/master/1577-number-of-ways-where-square-of-number-is-equal-to-product-of-two-numbers) |
@@ -1659,6 +1661,7 @@
 | [1156-swap-for-longest-repeated-character-substring](https://github.com/rajadityapal05/leetcode/tree/master/1156-swap-for-longest-repeated-character-substring) |
 | [1234-replace-the-substring-for-balanced-string](https://github.com/rajadityapal05/leetcode/tree/master/1234-replace-the-substring-for-balanced-string) |
 | [1248-count-number-of-nice-subarrays](https://github.com/rajadityapal05/leetcode/tree/master/1248-count-number-of-nice-subarrays) |
+| [1297-maximum-number-of-occurrences-of-a-substring](https://github.com/rajadityapal05/leetcode/tree/master/1297-maximum-number-of-occurrences-of-a-substring) |
 | [1610-maximum-number-of-visible-points](https://github.com/rajadityapal05/leetcode/tree/master/1610-maximum-number-of-visible-points) |
 ## Prefix Sum
 |  |
