@@ -457,6 +457,7 @@
 | [1297-maximum-number-of-occurrences-of-a-substring](https://github.com/rajadityapal05/leetcode/tree/master/1297-maximum-number-of-occurrences-of-a-substring) |
 | [1307-verbal-arithmetic-puzzle](https://github.com/rajadityapal05/leetcode/tree/master/1307-verbal-arithmetic-puzzle) |
 | [1324-print-words-vertically](https://github.com/rajadityapal05/leetcode/tree/master/1324-print-words-vertically) |
+| [1328-break-a-palindrome](https://github.com/rajadityapal05/leetcode/tree/master/1328-break-a-palindrome) |
 | [1360-number-of-days-between-two-dates](https://github.com/rajadityapal05/leetcode/tree/master/1360-number-of-days-between-two-dates) |
 | [1447-simplified-fractions](https://github.com/rajadityapal05/leetcode/tree/master/1447-simplified-fractions) |
 | [1513-number-of-substrings-with-only-1s](https://github.com/rajadityapal05/leetcode/tree/master/1513-number-of-substrings-with-only-1s) |
@@ -1629,6 +1630,7 @@
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/rajadityapal05/leetcode/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1247-minimum-swaps-to-make-strings-equal](https://github.com/rajadityapal05/leetcode/tree/master/1247-minimum-swaps-to-make-strings-equal) |
 | [1323-maximum-69-number](https://github.com/rajadityapal05/leetcode/tree/master/1323-maximum-69-number) |
+| [1328-break-a-palindrome](https://github.com/rajadityapal05/leetcode/tree/master/1328-break-a-palindrome) |
 | [1330-reverse-subarray-to-maximize-array-value](https://github.com/rajadityapal05/leetcode/tree/master/1330-reverse-subarray-to-maximize-array-value) |
 | [1363-largest-multiple-of-three](https://github.com/rajadityapal05/leetcode/tree/master/1363-largest-multiple-of-three) |
 | [1414-find-the-minimum-number-of-fibonacci-numbers-whose-sum-is-k](https://github.com/rajadityapal05/leetcode/tree/master/1414-find-the-minimum-number-of-fibonacci-numbers-whose-sum-is-k) |
