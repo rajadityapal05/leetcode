@@ -456,6 +456,7 @@
 | [1286-iterator-for-combination](https://github.com/rajadityapal05/leetcode/tree/master/1286-iterator-for-combination) |
 | [1297-maximum-number-of-occurrences-of-a-substring](https://github.com/rajadityapal05/leetcode/tree/master/1297-maximum-number-of-occurrences-of-a-substring) |
 | [1307-verbal-arithmetic-puzzle](https://github.com/rajadityapal05/leetcode/tree/master/1307-verbal-arithmetic-puzzle) |
+| [1324-print-words-vertically](https://github.com/rajadityapal05/leetcode/tree/master/1324-print-words-vertically) |
 | [1360-number-of-days-between-two-dates](https://github.com/rajadityapal05/leetcode/tree/master/1360-number-of-days-between-two-dates) |
 | [1447-simplified-fractions](https://github.com/rajadityapal05/leetcode/tree/master/1447-simplified-fractions) |
 | [1513-number-of-substrings-with-only-1s](https://github.com/rajadityapal05/leetcode/tree/master/1513-number-of-substrings-with-only-1s) |
@@ -969,6 +970,7 @@
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/rajadityapal05/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/rajadityapal05/leetcode/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
 | [1307-verbal-arithmetic-puzzle](https://github.com/rajadityapal05/leetcode/tree/master/1307-verbal-arithmetic-puzzle) |
+| [1324-print-words-vertically](https://github.com/rajadityapal05/leetcode/tree/master/1324-print-words-vertically) |
 | [1330-reverse-subarray-to-maximize-array-value](https://github.com/rajadityapal05/leetcode/tree/master/1330-reverse-subarray-to-maximize-array-value) |
 | [1352-product-of-the-last-k-numbers](https://github.com/rajadityapal05/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1363-largest-multiple-of-three](https://github.com/rajadityapal05/leetcode/tree/master/1363-largest-multiple-of-three) |
@@ -1812,6 +1814,7 @@
 | [1094-car-pooling](https://github.com/rajadityapal05/leetcode/tree/master/1094-car-pooling) |
 | [1103-distribute-candies-to-people](https://github.com/rajadityapal05/leetcode/tree/master/1103-distribute-candies-to-people) |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/rajadityapal05/leetcode/tree/master/1252-cells-with-odd-values-in-a-matrix) |
+| [1324-print-words-vertically](https://github.com/rajadityapal05/leetcode/tree/master/1324-print-words-vertically) |
 | [1518-water-bottles](https://github.com/rajadityapal05/leetcode/tree/master/1518-water-bottles) |
 | [1680-concatenation-of-consecutive-binary-numbers](https://github.com/rajadityapal05/leetcode/tree/master/1680-concatenation-of-consecutive-binary-numbers) |
 | [1688-count-of-matches-in-tournament](https://github.com/rajadityapal05/leetcode/tree/master/1688-count-of-matches-in-tournament) |
