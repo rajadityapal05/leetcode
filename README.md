@@ -443,6 +443,7 @@
 | [1071-greatest-common-divisor-of-strings](https://github.com/rajadityapal05/leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1079-letter-tile-possibilities](https://github.com/rajadityapal05/leetcode/tree/master/1079-letter-tile-possibilities) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/rajadityapal05/leetcode/tree/master/1081-smallest-subsequence-of-distinct-characters) |
+| [1138-alphabet-board-path](https://github.com/rajadityapal05/leetcode/tree/master/1138-alphabet-board-path) |
 | [1154-day-of-the-year](https://github.com/rajadityapal05/leetcode/tree/master/1154-day-of-the-year) |
 | [1156-swap-for-longest-repeated-character-substring](https://github.com/rajadityapal05/leetcode/tree/master/1156-swap-for-longest-repeated-character-substring) |
 | [1169-invalid-transactions](https://github.com/rajadityapal05/leetcode/tree/master/1169-invalid-transactions) |
@@ -1407,6 +1408,7 @@
 | [1072-flip-columns-for-maximum-number-of-equal-rows](https://github.com/rajadityapal05/leetcode/tree/master/1072-flip-columns-for-maximum-number-of-equal-rows) |
 | [1079-letter-tile-possibilities](https://github.com/rajadityapal05/leetcode/tree/master/1079-letter-tile-possibilities) |
 | [1090-largest-values-from-labels](https://github.com/rajadityapal05/leetcode/tree/master/1090-largest-values-from-labels) |
+| [1138-alphabet-board-path](https://github.com/rajadityapal05/leetcode/tree/master/1138-alphabet-board-path) |
 | [1156-swap-for-longest-repeated-character-substring](https://github.com/rajadityapal05/leetcode/tree/master/1156-swap-for-longest-repeated-character-substring) |
 | [1169-invalid-transactions](https://github.com/rajadityapal05/leetcode/tree/master/1169-invalid-transactions) |
 | [1170-compare-strings-by-frequency-of-the-smallest-character](https://github.com/rajadityapal05/leetcode/tree/master/1170-compare-strings-by-frequency-of-the-smallest-character) |
