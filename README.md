@@ -451,6 +451,7 @@
 | [1177-can-make-palindrome-from-substring](https://github.com/rajadityapal05/leetcode/tree/master/1177-can-make-palindrome-from-substring) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/rajadityapal05/leetcode/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1202-smallest-string-with-swaps](https://github.com/rajadityapal05/leetcode/tree/master/1202-smallest-string-with-swaps) |
+| [1208-get-equal-substrings-within-budget](https://github.com/rajadityapal05/leetcode/tree/master/1208-get-equal-substrings-within-budget) |
 | [1233-remove-sub-folders-from-the-filesystem](https://github.com/rajadityapal05/leetcode/tree/master/1233-remove-sub-folders-from-the-filesystem) |
 | [1234-replace-the-substring-for-balanced-string](https://github.com/rajadityapal05/leetcode/tree/master/1234-replace-the-substring-for-balanced-string) |
 | [1239-maximum-length-of-a-concatenated-string-with-unique-characters](https://github.com/rajadityapal05/leetcode/tree/master/1239-maximum-length-of-a-concatenated-string-with-unique-characters) |
@@ -1531,6 +1532,7 @@
 | [0981-time-based-key-value-store](https://github.com/rajadityapal05/leetcode/tree/master/0981-time-based-key-value-store) |
 | [1170-compare-strings-by-frequency-of-the-smallest-character](https://github.com/rajadityapal05/leetcode/tree/master/1170-compare-strings-by-frequency-of-the-smallest-character) |
 | [1201-ugly-number-iii](https://github.com/rajadityapal05/leetcode/tree/master/1201-ugly-number-iii) |
+| [1208-get-equal-substrings-within-budget](https://github.com/rajadityapal05/leetcode/tree/master/1208-get-equal-substrings-within-budget) |
 | [1237-find-positive-integer-solution-for-a-given-equation](https://github.com/rajadityapal05/leetcode/tree/master/1237-find-positive-integer-solution-for-a-given-equation) |
 | [1268-search-suggestions-system](https://github.com/rajadityapal05/leetcode/tree/master/1268-search-suggestions-system) |
 | [1648-sell-diminishing-valued-colored-balls](https://github.com/rajadityapal05/leetcode/tree/master/1648-sell-diminishing-valued-colored-balls) |
@@ -1673,6 +1675,7 @@
 | [1016-binary-string-with-substrings-representing-1-to-n](https://github.com/rajadityapal05/leetcode/tree/master/1016-binary-string-with-substrings-representing-1-to-n) |
 | [1040-moving-stones-until-consecutive-ii](https://github.com/rajadityapal05/leetcode/tree/master/1040-moving-stones-until-consecutive-ii) |
 | [1156-swap-for-longest-repeated-character-substring](https://github.com/rajadityapal05/leetcode/tree/master/1156-swap-for-longest-repeated-character-substring) |
+| [1208-get-equal-substrings-within-budget](https://github.com/rajadityapal05/leetcode/tree/master/1208-get-equal-substrings-within-budget) |
 | [1234-replace-the-substring-for-balanced-string](https://github.com/rajadityapal05/leetcode/tree/master/1234-replace-the-substring-for-balanced-string) |
 | [1248-count-number-of-nice-subarrays](https://github.com/rajadityapal05/leetcode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1297-maximum-number-of-occurrences-of-a-substring](https://github.com/rajadityapal05/leetcode/tree/master/1297-maximum-number-of-occurrences-of-a-substring) |
@@ -1697,6 +1700,7 @@
 | [1094-car-pooling](https://github.com/rajadityapal05/leetcode/tree/master/1094-car-pooling) |
 | [1140-stone-game-ii](https://github.com/rajadityapal05/leetcode/tree/master/1140-stone-game-ii) |
 | [1177-can-make-palindrome-from-substring](https://github.com/rajadityapal05/leetcode/tree/master/1177-can-make-palindrome-from-substring) |
+| [1208-get-equal-substrings-within-budget](https://github.com/rajadityapal05/leetcode/tree/master/1208-get-equal-substrings-within-budget) |
 | [1248-count-number-of-nice-subarrays](https://github.com/rajadityapal05/leetcode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1352-product-of-the-last-k-numbers](https://github.com/rajadityapal05/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/rajadityapal05/leetcode/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
