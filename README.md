@@ -466,6 +466,7 @@
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/rajadityapal05/leetcode/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
 | [1348-tweet-counts-per-frequency](https://github.com/rajadityapal05/leetcode/tree/master/1348-tweet-counts-per-frequency) |
 | [1360-number-of-days-between-two-dates](https://github.com/rajadityapal05/leetcode/tree/master/1360-number-of-days-between-two-dates) |
+| [1396-design-underground-system](https://github.com/rajadityapal05/leetcode/tree/master/1396-design-underground-system) |
 | [1447-simplified-fractions](https://github.com/rajadityapal05/leetcode/tree/master/1447-simplified-fractions) |
 | [1513-number-of-substrings-with-only-1s](https://github.com/rajadityapal05/leetcode/tree/master/1513-number-of-substrings-with-only-1s) |
 | [1573-number-of-ways-to-split-a-string](https://github.com/rajadityapal05/leetcode/tree/master/1573-number-of-ways-to-split-a-string) |
@@ -1430,6 +1431,7 @@
 | [1297-maximum-number-of-occurrences-of-a-substring](https://github.com/rajadityapal05/leetcode/tree/master/1297-maximum-number-of-occurrences-of-a-substring) |
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/rajadityapal05/leetcode/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
 | [1348-tweet-counts-per-frequency](https://github.com/rajadityapal05/leetcode/tree/master/1348-tweet-counts-per-frequency) |
+| [1396-design-underground-system](https://github.com/rajadityapal05/leetcode/tree/master/1396-design-underground-system) |
 | [1399-count-largest-group](https://github.com/rajadityapal05/leetcode/tree/master/1399-count-largest-group) |
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/rajadityapal05/leetcode/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 | [1577-number-of-ways-where-square-of-number-is-equal-to-product-of-two-numbers](https://github.com/rajadityapal05/leetcode/tree/master/1577-number-of-ways-where-square-of-number-is-equal-to-product-of-two-numbers) |
@@ -1464,6 +1466,7 @@
 | [1286-iterator-for-combination](https://github.com/rajadityapal05/leetcode/tree/master/1286-iterator-for-combination) |
 | [1348-tweet-counts-per-frequency](https://github.com/rajadityapal05/leetcode/tree/master/1348-tweet-counts-per-frequency) |
 | [1352-product-of-the-last-k-numbers](https://github.com/rajadityapal05/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
+| [1396-design-underground-system](https://github.com/rajadityapal05/leetcode/tree/master/1396-design-underground-system) |
 | [1622-fancy-sequence](https://github.com/rajadityapal05/leetcode/tree/master/1622-fancy-sequence) |
 ## Randomized
 |  |
