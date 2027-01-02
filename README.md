@@ -450,6 +450,7 @@
 | [1170-compare-strings-by-frequency-of-the-smallest-character](https://github.com/rajadityapal05/leetcode/tree/master/1170-compare-strings-by-frequency-of-the-smallest-character) |
 | [1177-can-make-palindrome-from-substring](https://github.com/rajadityapal05/leetcode/tree/master/1177-can-make-palindrome-from-substring) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/rajadityapal05/leetcode/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+| [1202-smallest-string-with-swaps](https://github.com/rajadityapal05/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1233-remove-sub-folders-from-the-filesystem](https://github.com/rajadityapal05/leetcode/tree/master/1233-remove-sub-folders-from-the-filesystem) |
 | [1234-replace-the-substring-for-balanced-string](https://github.com/rajadityapal05/leetcode/tree/master/1234-replace-the-substring-for-balanced-string) |
 | [1239-maximum-length-of-a-concatenated-string-with-unique-characters](https://github.com/rajadityapal05/leetcode/tree/master/1239-maximum-length-of-a-concatenated-string-with-unique-characters) |
@@ -961,6 +962,7 @@
 | [1169-invalid-transactions](https://github.com/rajadityapal05/leetcode/tree/master/1169-invalid-transactions) |
 | [1170-compare-strings-by-frequency-of-the-smallest-character](https://github.com/rajadityapal05/leetcode/tree/master/1170-compare-strings-by-frequency-of-the-smallest-character) |
 | [1177-can-make-palindrome-from-substring](https://github.com/rajadityapal05/leetcode/tree/master/1177-can-make-palindrome-from-substring) |
+| [1202-smallest-string-with-swaps](https://github.com/rajadityapal05/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/rajadityapal05/leetcode/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/rajadityapal05/leetcode/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1233-remove-sub-folders-from-the-filesystem](https://github.com/rajadityapal05/leetcode/tree/master/1233-remove-sub-folders-from-the-filesystem) |
@@ -1102,6 +1104,7 @@
 | [0959-regions-cut-by-slashes](https://github.com/rajadityapal05/leetcode/tree/master/0959-regions-cut-by-slashes) |
 | [0988-smallest-string-starting-from-leaf](https://github.com/rajadityapal05/leetcode/tree/master/0988-smallest-string-starting-from-leaf) |
 | [1034-coloring-a-border](https://github.com/rajadityapal05/leetcode/tree/master/1034-coloring-a-border) |
+| [1202-smallest-string-with-swaps](https://github.com/rajadityapal05/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1233-remove-sub-folders-from-the-filesystem](https://github.com/rajadityapal05/leetcode/tree/master/1233-remove-sub-folders-from-the-filesystem) |
 | [1766-tree-of-coprimes](https://github.com/rajadityapal05/leetcode/tree/master/1766-tree-of-coprimes) |
 | [1916-count-ways-to-build-rooms-in-an-ant-colony](https://github.com/rajadityapal05/leetcode/tree/master/1916-count-ways-to-build-rooms-in-an-ant-colony) |
@@ -1129,6 +1132,7 @@
 | [0959-regions-cut-by-slashes](https://github.com/rajadityapal05/leetcode/tree/master/0959-regions-cut-by-slashes) |
 | [1034-coloring-a-border](https://github.com/rajadityapal05/leetcode/tree/master/1034-coloring-a-border) |
 | [1162-as-far-from-land-as-possible](https://github.com/rajadityapal05/leetcode/tree/master/1162-as-far-from-land-as-possible) |
+| [1202-smallest-string-with-swaps](https://github.com/rajadityapal05/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [2101-detonate-the-maximum-bombs](https://github.com/rajadityapal05/leetcode/tree/master/2101-detonate-the-maximum-bombs) |
 ## Bézout's Lemma
 |  |
@@ -1268,6 +1272,7 @@
 | [1094-car-pooling](https://github.com/rajadityapal05/leetcode/tree/master/1094-car-pooling) |
 | [1169-invalid-transactions](https://github.com/rajadityapal05/leetcode/tree/master/1169-invalid-transactions) |
 | [1170-compare-strings-by-frequency-of-the-smallest-character](https://github.com/rajadityapal05/leetcode/tree/master/1170-compare-strings-by-frequency-of-the-smallest-character) |
+| [1202-smallest-string-with-swaps](https://github.com/rajadityapal05/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1268-search-suggestions-system](https://github.com/rajadityapal05/leetcode/tree/master/1268-search-suggestions-system) |
 | [1363-largest-multiple-of-three](https://github.com/rajadityapal05/leetcode/tree/master/1363-largest-multiple-of-three) |
 | [1610-maximum-number-of-visible-points](https://github.com/rajadityapal05/leetcode/tree/master/1610-maximum-number-of-visible-points) |
@@ -1415,6 +1420,7 @@
 | [1169-invalid-transactions](https://github.com/rajadityapal05/leetcode/tree/master/1169-invalid-transactions) |
 | [1170-compare-strings-by-frequency-of-the-smallest-character](https://github.com/rajadityapal05/leetcode/tree/master/1170-compare-strings-by-frequency-of-the-smallest-character) |
 | [1177-can-make-palindrome-from-substring](https://github.com/rajadityapal05/leetcode/tree/master/1177-can-make-palindrome-from-substring) |
+| [1202-smallest-string-with-swaps](https://github.com/rajadityapal05/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1248-count-number-of-nice-subarrays](https://github.com/rajadityapal05/leetcode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1297-maximum-number-of-occurrences-of-a-substring](https://github.com/rajadityapal05/leetcode/tree/master/1297-maximum-number-of-occurrences-of-a-substring) |
 | [1399-count-largest-group](https://github.com/rajadityapal05/leetcode/tree/master/1399-count-largest-group) |
@@ -2001,6 +2007,7 @@
 | [0721-accounts-merge](https://github.com/rajadityapal05/leetcode/tree/master/0721-accounts-merge) |
 | [0952-largest-component-size-by-common-factor](https://github.com/rajadityapal05/leetcode/tree/master/0952-largest-component-size-by-common-factor) |
 | [0959-regions-cut-by-slashes](https://github.com/rajadityapal05/leetcode/tree/master/0959-regions-cut-by-slashes) |
+| [1202-smallest-string-with-swaps](https://github.com/rajadityapal05/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/rajadityapal05/leetcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1627-graph-connectivity-with-threshold](https://github.com/rajadityapal05/leetcode/tree/master/1627-graph-connectivity-with-threshold) |
 ## Prime Factorization
