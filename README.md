@@ -456,6 +456,7 @@
 | [1234-replace-the-substring-for-balanced-string](https://github.com/rajadityapal05/leetcode/tree/master/1234-replace-the-substring-for-balanced-string) |
 | [1239-maximum-length-of-a-concatenated-string-with-unique-characters](https://github.com/rajadityapal05/leetcode/tree/master/1239-maximum-length-of-a-concatenated-string-with-unique-characters) |
 | [1247-minimum-swaps-to-make-strings-equal](https://github.com/rajadityapal05/leetcode/tree/master/1247-minimum-swaps-to-make-strings-equal) |
+| [1249-minimum-remove-to-make-valid-parentheses](https://github.com/rajadityapal05/leetcode/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [1268-search-suggestions-system](https://github.com/rajadityapal05/leetcode/tree/master/1268-search-suggestions-system) |
 | [1286-iterator-for-combination](https://github.com/rajadityapal05/leetcode/tree/master/1286-iterator-for-combination) |
 | [1297-maximum-number-of-occurrences-of-a-substring](https://github.com/rajadityapal05/leetcode/tree/master/1297-maximum-number-of-occurrences-of-a-substring) |
@@ -1780,6 +1781,7 @@
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/rajadityapal05/leetcode/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1130-minimum-cost-tree-from-leaf-values](https://github.com/rajadityapal05/leetcode/tree/master/1130-minimum-cost-tree-from-leaf-values) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/rajadityapal05/leetcode/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+| [1249-minimum-remove-to-make-valid-parentheses](https://github.com/rajadityapal05/leetcode/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [1776-car-fleet-ii](https://github.com/rajadityapal05/leetcode/tree/master/1776-car-fleet-ii) |
 | [1896-minimum-cost-to-change-the-final-value-of-expression](https://github.com/rajadityapal05/leetcode/tree/master/1896-minimum-cost-to-change-the-final-value-of-expression) |
 | [2019-the-score-of-students-solving-math-expression](https://github.com/rajadityapal05/leetcode/tree/master/2019-the-score-of-students-solving-math-expression) |
